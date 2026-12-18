@@ -1,0 +1,23 @@
+{
+  "uf": "CE",
+  "nome": "Previsão Ceará",
+  "instagram": "previsaoce",
+  "timezone": "America/Fortaleza",
+  "publicacao_ativa": false,
+  "horarios_planejados": {
+    "manha": "06:00",
+    "alertas": "10:00",
+    "noite": "18:00"
+  },
+  "apresentadores": [
+    "Bira",
+    "Bia"
+  ],
+  "duracao_maxima_segundos": 120,
+  "legendas": {
+    "seo": true,
+    "hashtags": false
+  },
+  "cta": "Comente sua cidade",
+  "status": "estrutura regional; motor de vídeo e publicação pendentes"
+}
