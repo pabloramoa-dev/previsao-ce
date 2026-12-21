@@ -8,7 +8,10 @@ name: Resumo diário de alertas — 14h BRT
 # Os antigos alertas das 11h e 14h NÃO existem neste canal.
 on:
   schedule:
-    - cron: '0 17 * * *' # 14h BRT
+    - cron: '0 17 * * *' # 14h BRT (reserva)
+  # Gatilho principal: cron-job.org às 14h, POST /dispatches {"event_type":"alertas"}.
+  repository_dispatch:
+    types: [alertas]
   workflow_dispatch:
     inputs:
       simular:
@@ -86,7 +89,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: alerta-es-${{ github.run_id }}
+          name: alerta-ce-${{ github.run_id }}
           path: output/plantao_ce/
           if-no-files-found: warn
           retention-days: 3
@@ -140,7 +143,7 @@ jobs:
           EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
           IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
           IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
-        run: python -m scripts.publicar_story --video-url "${{ steps.media.outputs.url }}" --chave "alerta-es-${{ steps.dup.outputs.chave }}"
+        run: python -m scripts.publicar_story --video-url "${{ steps.media.outputs.url }}" --chave "alerta-ce-${{ steps.dup.outputs.chave }}"
       - name: Registrar publicação
         if: ${{ always() && steps.publicar.conclusion != 'skipped' && steps.janela.outputs.liberada == 'true' }}
         run: |
