@@ -1,0 +1,590 @@
+versao: 1
+uf: CE
+nome: Ceará
+curto: Ceará
+artigo: o
+regiao_id: estado_ce
+marca: PREVISÃO CEARÁ
+marca_falada: Previsão Ceará
+handle: previsaoce
+slogan: O tempo no Ceará, do litoral ao sertão.
+repo: pabloramoa-dev/previsao-ce
+fuso_utc: -3
+timezone: America/Fortaleza
+recorte:
+  lat_min: -7.95
+  lat_max: -2.7
+  lon_min: -41.5
+  lon_max: -37.2
+litoral: true
+cenario: litoral
+ticker: CE
+titulos:
+  antes_de_sair: CEARÁ ANTES DE SAIR
+  amanha_no_estado: AMANHÃ NO CEARÁ
+apresentadores:
+  bira:
+    cargo: TEMPO NO CEARÁ
+  bia:
+    cargo: O TEMPO DE AMANHÃ · CE
+hashtags:
+  padrao: ''
+  antes_de_sair: ''
+  chove_onde: ''
+  fim_de_semana: ''
+  vai_dar_praia: ''
+  vai_ao_jogo: ''
+  amanha_no_estado: ''
+legenda:
+  abrangencia: no Ceará
+  unidade: cidade
+formatos_desligados:
+- vai_ao_jogo
+regioes:
+- rotulo: Grande Fortaleza
+  ids:
+  - fortaleza
+  - aquiraz
+  - cascavel
+  - caucaia
+  - chorozinho
+  - eusebio
+  - guaiuba
+  - horizonte
+  - itaitinga
+  - maracanau
+  - maranguape
+  - pacajus
+  - pacatuba
+  - paracuru
+  - paraipaba
+  - pindoretama
+  - sao_goncalo_do_amarante
+  - sao_luis_do_curu
+  - trairi
+  zonas:
+  - z_grande_fortaleza
+- rotulo: Litoral Leste
+  ids:
+  - aracati
+  - beberibe
+  - fortim
+  - icapui
+  - itaicaba
+  - jaguaruana
+  zonas:
+  - z_litoral_leste
+- rotulo: Vale do Jaguaribe
+  ids:
+  - limoeiro_do_norte
+  - alto_santo
+  - erere
+  - iracema
+  - jaguaretama
+  - jaguaribara
+  - jaguaribe
+  - morada_nova
+  - palhano
+  - pereiro
+  - potiretama
+  - quixere
+  - russas
+  - sao_joao_do_jaguaribe
+  - tabuleiro_do_norte
+  zonas:
+  - z_vale_do_jaguaribe
+- rotulo: Sertão Central
+  ids:
+  - quixada
+  - banabuiu
+  - choro
+  - deputado_irapuan_pinheiro
+  - ibaretama
+  - ibicuitinga
+  - milha
+  - mombaca
+  - pedra_branca
+  - piquet_carneiro
+  - quixeramobim
+  - senador_pompeu
+  - solonopole
+  zonas:
+  - z_sertao_central
+- rotulo: Centro-Sul
+  ids:
+  - iguatu
+  - acopiara
+  - baixio
+  - carius
+  - catarina
+  - cedro
+  - ico
+  - ipaumirim
+  - jucas
+  - oros
+  - quixelo
+  - saboeiro
+  - umari
+  zonas:
+  - z_centro_sul
+- rotulo: Cariri
+  ids:
+  - juazeiro_do_norte
+  - abaiara
+  - altaneira
+  - antonina_do_norte
+  - araripe
+  - assare
+  - aurora
+  - barbalha
+  - barro
+  - brejo_santo
+  - campos_sales
+  - caririacu
+  - crato
+  - farias_brito
+  - granjeiro
+  - jardim
+  - jati
+  - lavras_da_mangabeira
+  - mauriti
+  - milagres
+  - missao_velha
+  - nova_olinda
+  - penaforte
+  - porteiras
+  - potengi
+  - salitre
+  - santana_do_cariri
+  - tarrafas
+  - varzea_alegre
+  zonas:
+  - z_cariri
+- rotulo: Maciço de Baturité
+  ids:
+  - baturite
+  - acarape
+  - aracoiaba
+  - aratuba
+  - barreira
+  - capistrano
+  - guaramiranga
+  - itapiuna
+  - mulungu
+  - ocara
+  - pacoti
+  - palmacia
+  - redencao
+  zonas:
+  - z_macico_de_baturite
+- rotulo: Litoral Oeste
+  ids:
+  - itapipoca
+  - amontada
+  - apuiares
+  - general_sampaio
+  - iraucuba
+  - itapaje
+  - miraima
+  - pentecoste
+  - tejucuoca
+  - tururu
+  - umirim
+  - uruburetama
+  zonas:
+  - z_litoral_oeste
+- rotulo: Litoral Norte
+  ids:
+  - camocim
+  - acarau
+  - barroquinha
+  - bela_cruz
+  - chaval
+  - cruz
+  - granja
+  - itarema
+  - jijoca_de_jericoacoara
+  - marco
+  - martinopole
+  - morrinhos
+  - uruoca
+  zonas:
+  - z_litoral_norte
+- rotulo: Serra da Ibiapaba
+  ids:
+  - tiangua
+  - carnaubal
+  - croata
+  - guaraciaba_do_norte
+  - ibiapina
+  - ipu
+  - sao_benedito
+  - ubajara
+  - vicosa_do_ceara
+  zonas:
+  - z_serra_da_ibiapaba
+- rotulo: Sertão de Sobral
+  ids:
+  - sobral
+  - alcantaras
+  - carire
+  - coreau
+  - forquilha
+  - frecheirinha
+  - graca
+  - groairas
+  - massape
+  - meruoca
+  - moraujo
+  - mucambo
+  - pacuja
+  - pires_ferreira
+  - reriutaba
+  - santana_do_acarau
+  - senador_sa
+  - varjota
+  zonas:
+  - z_sertao_de_sobral
+- rotulo: Crateús e Inhamuns
+  ids:
+  - crateus
+  - ararenda
+  - catunda
+  - hidrolandia
+  - independencia
+  - ipaporanga
+  - ipueiras
+  - monsenhor_tabosa
+  - nova_russas
+  - novo_oriente
+  - poranga
+  - santa_quiteria
+  - tamboril
+  - taua
+  - aiuaba
+  - arneiroz
+  - parambu
+  - quiterianopolis
+  zonas:
+  - z_sertao_dos_crateus
+  - z_sertao_dos_inhamuns
+- rotulo: Sertão de Canindé
+  ids:
+  - caninde
+  - boa_viagem
+  - caridade
+  - itatira
+  - madalena
+  - paramoti
+  zonas:
+  - z_sertao_de_caninde
+falado: {}
+preposicoes:
+  na:
+  - Grande Fortaleza
+  - Serra da Ibiapaba
+  'no':
+  - Litoral Leste
+  - Vale do Jaguaribe
+  - Sertão Central
+  - Centro-Sul
+  - Cariri
+  - Maciço de Baturité
+  - Litoral Oeste
+  - Litoral Norte
+  - Sertão de Sobral
+  - Sertão de Canindé
+  - Sertão dos Crateús
+  - Sertão dos Inhamuns
+  nas: []
+  nos: []
+destaques_semana: []
+rotacao_territorial: true
+territorios:
+- nome: Cariri
+  ids:
+  - juazeiro_do_norte
+  - abaiara
+  - altaneira
+  - antonina_do_norte
+  - araripe
+  - assare
+  - aurora
+  - barbalha
+  - barro
+  - brejo_santo
+  - campos_sales
+  - caririacu
+  - crato
+  - farias_brito
+  - granjeiro
+  - jardim
+  - jati
+  - lavras_da_mangabeira
+  - mauriti
+  - milagres
+  - missao_velha
+  - nova_olinda
+  - penaforte
+  - porteiras
+  - potengi
+  - salitre
+  - santana_do_cariri
+  - tarrafas
+  - varzea_alegre
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Centro-Sul
+  ids:
+  - iguatu
+  - acopiara
+  - baixio
+  - carius
+  - catarina
+  - cedro
+  - ico
+  - ipaumirim
+  - jucas
+  - oros
+  - quixelo
+  - saboeiro
+  - umari
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Grande Fortaleza
+  ids:
+  - fortaleza
+  - aquiraz
+  - cascavel
+  - caucaia
+  - chorozinho
+  - eusebio
+  - guaiuba
+  - horizonte
+  - itaitinga
+  - maracanau
+  - maranguape
+  - pacajus
+  - pacatuba
+  - paracuru
+  - paraipaba
+  - pindoretama
+  - sao_goncalo_do_amarante
+  - sao_luis_do_curu
+  - trairi
+  atencao_editorial: Chuvas fortes concentradas, alagamentos, ventos e ressaca no litoral.
+- nome: Litoral Leste
+  ids:
+  - aracati
+  - beberibe
+  - fortim
+  - icapui
+  - itaicaba
+  - jaguaruana
+  atencao_editorial: Chuvas fortes concentradas, alagamentos, ventos e ressaca no litoral.
+- nome: Litoral Norte
+  ids:
+  - camocim
+  - acarau
+  - barroquinha
+  - bela_cruz
+  - chaval
+  - cruz
+  - granja
+  - itarema
+  - jijoca_de_jericoacoara
+  - marco
+  - martinopole
+  - morrinhos
+  - uruoca
+  atencao_editorial: Chuvas fortes concentradas, alagamentos, ventos e ressaca no litoral.
+- nome: Litoral Oeste
+  ids:
+  - itapipoca
+  - amontada
+  - apuiares
+  - general_sampaio
+  - iraucuba
+  - itapaje
+  - miraima
+  - pentecoste
+  - tejucuoca
+  - tururu
+  - umirim
+  - uruburetama
+  atencao_editorial: Chuvas fortes concentradas, alagamentos, ventos e ressaca no litoral.
+- nome: Maciço de Baturité
+  ids:
+  - baturite
+  - acarape
+  - aracoiaba
+  - aratuba
+  - barreira
+  - capistrano
+  - guaramiranga
+  - itapiuna
+  - mulungu
+  - ocara
+  - pacoti
+  - palmacia
+  - redencao
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Serra da Ibiapaba
+  ids:
+  - tiangua
+  - carnaubal
+  - croata
+  - guaraciaba_do_norte
+  - ibiapina
+  - ipu
+  - sao_benedito
+  - ubajara
+  - vicosa_do_ceara
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Sertão Central
+  ids:
+  - quixada
+  - banabuiu
+  - choro
+  - deputado_irapuan_pinheiro
+  - ibaretama
+  - ibicuitinga
+  - milha
+  - mombaca
+  - pedra_branca
+  - piquet_carneiro
+  - quixeramobim
+  - senador_pompeu
+  - solonopole
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Sertão de Canindé
+  ids:
+  - caninde
+  - boa_viagem
+  - caridade
+  - itatira
+  - madalena
+  - paramoti
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Sertão de Sobral
+  ids:
+  - sobral
+  - alcantaras
+  - carire
+  - coreau
+  - forquilha
+  - frecheirinha
+  - graca
+  - groairas
+  - massape
+  - meruoca
+  - moraujo
+  - mucambo
+  - pacuja
+  - pires_ferreira
+  - reriutaba
+  - santana_do_acarau
+  - senador_sa
+  - varjota
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Sertão dos Crateús
+  ids:
+  - crateus
+  - ararenda
+  - catunda
+  - hidrolandia
+  - independencia
+  - ipaporanga
+  - ipueiras
+  - monsenhor_tabosa
+  - nova_russas
+  - novo_oriente
+  - poranga
+  - santa_quiteria
+  - tamboril
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Sertão dos Inhamuns
+  ids:
+  - taua
+  - aiuaba
+  - arneiroz
+  - parambu
+  - quiterianopolis
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+- nome: Vale do Jaguaribe
+  ids:
+  - limoeiro_do_norte
+  - alto_santo
+  - erere
+  - iracema
+  - jaguaretama
+  - jaguaribara
+  - jaguaribe
+  - morada_nova
+  - palhano
+  - pereiro
+  - potiretama
+  - quixere
+  - russas
+  - sao_joao_do_jaguaribe
+  - tabuleiro_do_norte
+  atencao_editorial: Chuvas fortes concentradas, raios, calor intenso e baixa umidade no sertão.
+regioes_editoriais:
+- nome: Grande Fortaleza
+  territorios:
+  - Grande Fortaleza
+- nome: Litoral Leste
+  territorios:
+  - Litoral Leste
+- nome: Vale do Jaguaribe
+  territorios:
+  - Vale do Jaguaribe
+- nome: Sertão Central
+  territorios:
+  - Sertão Central
+- nome: Centro-Sul
+  territorios:
+  - Centro-Sul
+- nome: Cariri
+  territorios:
+  - Cariri
+- nome: Maciço de Baturité
+  territorios:
+  - Maciço de Baturité
+- nome: Litoral Oeste
+  territorios:
+  - Litoral Oeste
+- nome: Litoral Norte
+  territorios:
+  - Litoral Norte
+- nome: Serra da Ibiapaba
+  territorios:
+  - Serra da Ibiapaba
+- nome: Sertão de Sobral
+  territorios:
+  - Sertão de Sobral
+- nome: Crateús e Inhamuns
+  territorios:
+  - Sertão dos Crateús
+  - Sertão dos Inhamuns
+- nome: Sertão de Canindé
+  territorios:
+  - Sertão de Canindé
+quadro_por_turno:
+  manha:
+  - Grande Fortaleza
+  - Litoral Leste
+  - Vale do Jaguaribe
+  - Sertão Central
+  - Centro-Sul
+  - Cariri
+  - Maciço de Baturité
+  noite:
+  - Grande Fortaleza
+  - Litoral Oeste
+  - Litoral Norte
+  - Serra da Ibiapaba
+  - Sertão de Sobral
+  - Crateús e Inhamuns
+  - Sertão de Canindé
+rodizio_persistente: true
+destaques: {}
+duracao_max_s: 120

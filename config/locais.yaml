@@ -1,0 +1,3236 @@
+meta:
+  version: 1
+  region: estado_ce
+  timezone: America/Fortaleza
+  source_note: 'Municípios: IBGE; regiões de planejamento: SEFAZ-CE; coordenadas das sedes: kelvins/municipios-brasileiros
+    (MIT).'
+municipalities:
+  juazeiro_do_norte:
+    name: Juazeiro do Norte
+    uf: CE
+  abaiara:
+    name: Abaiara
+    uf: CE
+  altaneira:
+    name: Altaneira
+    uf: CE
+  antonina_do_norte:
+    name: Antonina do Norte
+    uf: CE
+  araripe:
+    name: Araripe
+    uf: CE
+  assare:
+    name: Assaré
+    uf: CE
+  aurora:
+    name: Aurora
+    uf: CE
+  barbalha:
+    name: Barbalha
+    uf: CE
+  barro:
+    name: Barro
+    uf: CE
+  brejo_santo:
+    name: Brejo Santo
+    uf: CE
+  campos_sales:
+    name: Campos Sales
+    uf: CE
+  caririacu:
+    name: Caririaçu
+    uf: CE
+  crato:
+    name: Crato
+    uf: CE
+  farias_brito:
+    name: Farias Brito
+    uf: CE
+  granjeiro:
+    name: Granjeiro
+    uf: CE
+  jardim:
+    name: Jardim
+    uf: CE
+  jati:
+    name: Jati
+    uf: CE
+  lavras_da_mangabeira:
+    name: Lavras da Mangabeira
+    uf: CE
+  mauriti:
+    name: Mauriti
+    uf: CE
+  milagres:
+    name: Milagres
+    uf: CE
+  missao_velha:
+    name: Missão Velha
+    uf: CE
+  nova_olinda:
+    name: Nova Olinda
+    uf: CE
+  penaforte:
+    name: Penaforte
+    uf: CE
+  porteiras:
+    name: Porteiras
+    uf: CE
+  potengi:
+    name: Potengi
+    uf: CE
+  salitre:
+    name: Salitre
+    uf: CE
+  santana_do_cariri:
+    name: Santana do Cariri
+    uf: CE
+  tarrafas:
+    name: Tarrafas
+    uf: CE
+  varzea_alegre:
+    name: Várzea Alegre
+    uf: CE
+  iguatu:
+    name: Iguatu
+    uf: CE
+  acopiara:
+    name: Acopiara
+    uf: CE
+  baixio:
+    name: Baixio
+    uf: CE
+  carius:
+    name: Cariús
+    uf: CE
+  catarina:
+    name: Catarina
+    uf: CE
+  cedro:
+    name: Cedro
+    uf: CE
+  ico:
+    name: Icó
+    uf: CE
+  ipaumirim:
+    name: Ipaumirim
+    uf: CE
+  jucas:
+    name: Jucás
+    uf: CE
+  oros:
+    name: Orós
+    uf: CE
+  quixelo:
+    name: Quixelô
+    uf: CE
+  saboeiro:
+    name: Saboeiro
+    uf: CE
+  umari:
+    name: Umari
+    uf: CE
+  fortaleza:
+    name: Fortaleza
+    uf: CE
+  aquiraz:
+    name: Aquiraz
+    uf: CE
+  cascavel:
+    name: Cascavel
+    uf: CE
+  caucaia:
+    name: Caucaia
+    uf: CE
+  chorozinho:
+    name: Chorozinho
+    uf: CE
+  eusebio:
+    name: Eusébio
+    uf: CE
+  guaiuba:
+    name: Guaiúba
+    uf: CE
+  horizonte:
+    name: Horizonte
+    uf: CE
+  itaitinga:
+    name: Itaitinga
+    uf: CE
+  maracanau:
+    name: Maracanaú
+    uf: CE
+  maranguape:
+    name: Maranguape
+    uf: CE
+  pacajus:
+    name: Pacajus
+    uf: CE
+  pacatuba:
+    name: Pacatuba
+    uf: CE
+  paracuru:
+    name: Paracuru
+    uf: CE
+  paraipaba:
+    name: Paraipaba
+    uf: CE
+  pindoretama:
+    name: Pindoretama
+    uf: CE
+  sao_goncalo_do_amarante:
+    name: São Gonçalo do Amarante
+    uf: CE
+  sao_luis_do_curu:
+    name: São Luís do Curu
+    uf: CE
+  trairi:
+    name: Trairi
+    uf: CE
+  aracati:
+    name: Aracati
+    uf: CE
+  beberibe:
+    name: Beberibe
+    uf: CE
+  fortim:
+    name: Fortim
+    uf: CE
+  icapui:
+    name: Icapuí
+    uf: CE
+  itaicaba:
+    name: Itaiçaba
+    uf: CE
+  jaguaruana:
+    name: Jaguaruana
+    uf: CE
+  camocim:
+    name: Camocim
+    uf: CE
+  acarau:
+    name: Acaraú
+    uf: CE
+  barroquinha:
+    name: Barroquinha
+    uf: CE
+  bela_cruz:
+    name: Bela Cruz
+    uf: CE
+  chaval:
+    name: Chaval
+    uf: CE
+  cruz:
+    name: Cruz
+    uf: CE
+  granja:
+    name: Granja
+    uf: CE
+  itarema:
+    name: Itarema
+    uf: CE
+  jijoca_de_jericoacoara:
+    name: Jijoca de Jericoacoara
+    uf: CE
+  marco:
+    name: Marco
+    uf: CE
+  martinopole:
+    name: Martinópole
+    uf: CE
+  morrinhos:
+    name: Morrinhos
+    uf: CE
+  uruoca:
+    name: Uruoca
+    uf: CE
+  itapipoca:
+    name: Itapipoca
+    uf: CE
+  amontada:
+    name: Amontada
+    uf: CE
+  apuiares:
+    name: Apuiarés
+    uf: CE
+  general_sampaio:
+    name: General Sampaio
+    uf: CE
+  iraucuba:
+    name: Irauçuba
+    uf: CE
+  itapaje:
+    name: Itapajé
+    uf: CE
+  miraima:
+    name: Miraíma
+    uf: CE
+  pentecoste:
+    name: Pentecoste
+    uf: CE
+  tejucuoca:
+    name: Tejuçuoca
+    uf: CE
+  tururu:
+    name: Tururu
+    uf: CE
+  umirim:
+    name: Umirim
+    uf: CE
+  uruburetama:
+    name: Uruburetama
+    uf: CE
+  baturite:
+    name: Baturité
+    uf: CE
+  acarape:
+    name: Acarape
+    uf: CE
+  aracoiaba:
+    name: Aracoiaba
+    uf: CE
+  aratuba:
+    name: Aratuba
+    uf: CE
+  barreira:
+    name: Barreira
+    uf: CE
+  capistrano:
+    name: Capistrano
+    uf: CE
+  guaramiranga:
+    name: Guaramiranga
+    uf: CE
+  itapiuna:
+    name: Itapiúna
+    uf: CE
+  mulungu:
+    name: Mulungu
+    uf: CE
+  ocara:
+    name: Ocara
+    uf: CE
+  pacoti:
+    name: Pacoti
+    uf: CE
+  palmacia:
+    name: Palmácia
+    uf: CE
+  redencao:
+    name: Redenção
+    uf: CE
+  tiangua:
+    name: Tianguá
+    uf: CE
+  carnaubal:
+    name: Carnaubal
+    uf: CE
+  croata:
+    name: Croatá
+    uf: CE
+  guaraciaba_do_norte:
+    name: Guaraciaba do Norte
+    uf: CE
+  ibiapina:
+    name: Ibiapina
+    uf: CE
+  ipu:
+    name: Ipu
+    uf: CE
+  sao_benedito:
+    name: São Benedito
+    uf: CE
+  ubajara:
+    name: Ubajara
+    uf: CE
+  vicosa_do_ceara:
+    name: Viçosa do Ceará
+    uf: CE
+  quixada:
+    name: Quixadá
+    uf: CE
+  banabuiu:
+    name: Banabuiú
+    uf: CE
+  choro:
+    name: Choró
+    uf: CE
+  deputado_irapuan_pinheiro:
+    name: Deputado Irapuan Pinheiro
+    uf: CE
+  ibaretama:
+    name: Ibaretama
+    uf: CE
+  ibicuitinga:
+    name: Ibicuitinga
+    uf: CE
+  milha:
+    name: Milhã
+    uf: CE
+  mombaca:
+    name: Mombaça
+    uf: CE
+  pedra_branca:
+    name: Pedra Branca
+    uf: CE
+  piquet_carneiro:
+    name: Piquet Carneiro
+    uf: CE
+  quixeramobim:
+    name: Quixeramobim
+    uf: CE
+  senador_pompeu:
+    name: Senador Pompeu
+    uf: CE
+  solonopole:
+    name: Solonópole
+    uf: CE
+  caninde:
+    name: Canindé
+    uf: CE
+  boa_viagem:
+    name: Boa Viagem
+    uf: CE
+  caridade:
+    name: Caridade
+    uf: CE
+  itatira:
+    name: Itatira
+    uf: CE
+  madalena:
+    name: Madalena
+    uf: CE
+  paramoti:
+    name: Paramoti
+    uf: CE
+  sobral:
+    name: Sobral
+    uf: CE
+  alcantaras:
+    name: Alcântaras
+    uf: CE
+  carire:
+    name: Cariré
+    uf: CE
+  coreau:
+    name: Coreaú
+    uf: CE
+  forquilha:
+    name: Forquilha
+    uf: CE
+  frecheirinha:
+    name: Frecheirinha
+    uf: CE
+  graca:
+    name: Graça
+    uf: CE
+  groairas:
+    name: Groaíras
+    uf: CE
+  massape:
+    name: Massapê
+    uf: CE
+  meruoca:
+    name: Meruoca
+    uf: CE
+  moraujo:
+    name: Moraújo
+    uf: CE
+  mucambo:
+    name: Mucambo
+    uf: CE
+  pacuja:
+    name: Pacujá
+    uf: CE
+  pires_ferreira:
+    name: Pires Ferreira
+    uf: CE
+  reriutaba:
+    name: Reriutaba
+    uf: CE
+  santana_do_acarau:
+    name: Santana do Acaraú
+    uf: CE
+  senador_sa:
+    name: Senador Sá
+    uf: CE
+  varjota:
+    name: Varjota
+    uf: CE
+  crateus:
+    name: Crateús
+    uf: CE
+  ararenda:
+    name: Ararendá
+    uf: CE
+  catunda:
+    name: Catunda
+    uf: CE
+  hidrolandia:
+    name: Hidrolândia
+    uf: CE
+  independencia:
+    name: Independência
+    uf: CE
+  ipaporanga:
+    name: Ipaporanga
+    uf: CE
+  ipueiras:
+    name: Ipueiras
+    uf: CE
+  monsenhor_tabosa:
+    name: Monsenhor Tabosa
+    uf: CE
+  nova_russas:
+    name: Nova Russas
+    uf: CE
+  novo_oriente:
+    name: Novo Oriente
+    uf: CE
+  poranga:
+    name: Poranga
+    uf: CE
+  santa_quiteria:
+    name: Santa Quitéria
+    uf: CE
+  tamboril:
+    name: Tamboril
+    uf: CE
+  taua:
+    name: Tauá
+    uf: CE
+  aiuaba:
+    name: Aiuaba
+    uf: CE
+  arneiroz:
+    name: Arneiroz
+    uf: CE
+  parambu:
+    name: Parambu
+    uf: CE
+  quiterianopolis:
+    name: Quiterianópolis
+    uf: CE
+  limoeiro_do_norte:
+    name: Limoeiro do Norte
+    uf: CE
+  alto_santo:
+    name: Alto Santo
+    uf: CE
+  erere:
+    name: Ereré
+    uf: CE
+  iracema:
+    name: Iracema
+    uf: CE
+  jaguaretama:
+    name: Jaguaretama
+    uf: CE
+  jaguaribara:
+    name: Jaguaribara
+    uf: CE
+  jaguaribe:
+    name: Jaguaribe
+    uf: CE
+  morada_nova:
+    name: Morada Nova
+    uf: CE
+  palhano:
+    name: Palhano
+    uf: CE
+  pereiro:
+    name: Pereiro
+    uf: CE
+  potiretama:
+    name: Potiretama
+    uf: CE
+  quixere:
+    name: Quixeré
+    uf: CE
+  russas:
+    name: Russas
+    uf: CE
+  sao_joao_do_jaguaribe:
+    name: São João do Jaguaribe
+    uf: CE
+  tabuleiro_do_norte:
+    name: Tabuleiro do Norte
+    uf: CE
+zones:
+  z_cariri:
+    name: Cariri
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_centro_sul:
+    name: Centro-Sul
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_grande_fortaleza:
+    name: Grande Fortaleza
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_litoral_leste:
+    name: Litoral Leste
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_litoral_norte:
+    name: Litoral Norte
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_litoral_oeste:
+    name: Litoral Oeste
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_macico_de_baturite:
+    name: Maciço de Baturité
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_serra_da_ibiapaba:
+    name: Serra da Ibiapaba
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_sertao_central:
+    name: Sertão Central
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_sertao_de_caninde:
+    name: Sertão de Canindé
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_sertao_de_sobral:
+    name: Sertão de Sobral
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_sertao_dos_crateus:
+    name: Sertão dos Crateús
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_sertao_dos_inhamuns:
+    name: Sertão dos Inhamuns
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_vale_do_jaguaribe:
+    name: Vale do Jaguaribe
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+locations:
+- id: juazeiro_do_norte
+  name: Juazeiro do Norte
+  zone: z_cariri
+  municipality: juazeiro_do_norte
+  type: city
+  latitude: -7.19621
+  longitude: -39.3076
+  aliases:
+  - Juazeiro do Norte
+  - juazeiro do norte
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2307304
+  regiao_planejamento: Cariri
+- id: abaiara
+  name: Abaiara
+  zone: z_cariri
+  municipality: abaiara
+  type: city
+  latitude: -7.34588
+  longitude: -39.0416
+  aliases:
+  - Abaiara
+  - abaiara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300101
+  regiao_planejamento: Cariri
+- id: altaneira
+  name: Altaneira
+  zone: z_cariri
+  municipality: altaneira
+  type: city
+  latitude: -6.99837
+  longitude: -39.7356
+  aliases:
+  - Altaneira
+  - altaneira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300606
+  regiao_planejamento: Cariri
+- id: antonina_do_norte
+  name: Antonina do Norte
+  zone: z_cariri
+  municipality: antonina_do_norte
+  type: city
+  latitude: -6.76919
+  longitude: -39.987
+  aliases:
+  - Antonina do Norte
+  - antonina do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300804
+  regiao_planejamento: Cariri
+- id: araripe
+  name: Araripe
+  zone: z_cariri
+  municipality: araripe
+  type: city
+  latitude: -7.21319
+  longitude: -40.1359
+  aliases:
+  - Araripe
+  - araripe
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301307
+  regiao_planejamento: Cariri
+- id: assare
+  name: Assaré
+  zone: z_cariri
+  municipality: assare
+  type: city
+  latitude: -6.8669
+  longitude: -39.8689
+  aliases:
+  - Assaré
+  - assare
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301604
+  regiao_planejamento: Cariri
+- id: aurora
+  name: Aurora
+  zone: z_cariri
+  municipality: aurora
+  type: city
+  latitude: -6.93349
+  longitude: -38.9742
+  aliases:
+  - Aurora
+  - aurora
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301703
+  regiao_planejamento: Cariri
+- id: barbalha
+  name: Barbalha
+  zone: z_cariri
+  municipality: barbalha
+  type: city
+  latitude: -7.2982
+  longitude: -39.3021
+  aliases:
+  - Barbalha
+  - barbalha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301901
+  regiao_planejamento: Cariri
+- id: barro
+  name: Barro
+  zone: z_cariri
+  municipality: barro
+  type: city
+  latitude: -7.17188
+  longitude: -38.7741
+  aliases:
+  - Barro
+  - barro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302008
+  regiao_planejamento: Cariri
+- id: brejo_santo
+  name: Brejo Santo
+  zone: z_cariri
+  municipality: brejo_santo
+  type: city
+  latitude: -7.48469
+  longitude: -38.9799
+  aliases:
+  - Brejo Santo
+  - brejo santo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302503
+  regiao_planejamento: Cariri
+- id: campos_sales
+  name: Campos Sales
+  zone: z_cariri
+  municipality: campos_sales
+  type: city
+  latitude: -7.06761
+  longitude: -40.3687
+  aliases:
+  - Campos Sales
+  - campos sales
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302701
+  regiao_planejamento: Cariri
+- id: caririacu
+  name: Caririaçu
+  zone: z_cariri
+  municipality: caririacu
+  type: city
+  latitude: -7.02808
+  longitude: -39.2828
+  aliases:
+  - Caririaçu
+  - caririacu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303204
+  regiao_planejamento: Cariri
+- id: crato
+  name: Crato
+  zone: z_cariri
+  municipality: crato
+  type: city
+  latitude: -7.2153
+  longitude: -39.4103
+  aliases:
+  - Crato
+  - crato
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304202
+  regiao_planejamento: Cariri
+- id: farias_brito
+  name: Farias Brito
+  zone: z_cariri
+  municipality: farias_brito
+  type: city
+  latitude: -6.92146
+  longitude: -39.5651
+  aliases:
+  - Farias Brito
+  - farias brito
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304301
+  regiao_planejamento: Cariri
+- id: granjeiro
+  name: Granjeiro
+  zone: z_cariri
+  municipality: granjeiro
+  type: city
+  latitude: -6.88134
+  longitude: -39.2144
+  aliases:
+  - Granjeiro
+  - granjeiro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304806
+  regiao_planejamento: Cariri
+- id: jardim
+  name: Jardim
+  zone: z_cariri
+  municipality: jardim
+  type: city
+  latitude: -7.57599
+  longitude: -39.2826
+  aliases:
+  - Jardim
+  - jardim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307106
+  regiao_planejamento: Cariri
+- id: jati
+  name: Jati
+  zone: z_cariri
+  municipality: jati
+  type: city
+  latitude: -7.6797
+  longitude: -39.0029
+  aliases:
+  - Jati
+  - jati
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307205
+  regiao_planejamento: Cariri
+- id: lavras_da_mangabeira
+  name: Lavras da Mangabeira
+  zone: z_cariri
+  municipality: lavras_da_mangabeira
+  type: city
+  latitude: -6.7448
+  longitude: -38.9706
+  aliases:
+  - Lavras da Mangabeira
+  - lavras da mangabeira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307502
+  regiao_planejamento: Cariri
+- id: mauriti
+  name: Mauriti
+  zone: z_cariri
+  municipality: mauriti
+  type: city
+  latitude: -7.38597
+  longitude: -38.7708
+  aliases:
+  - Mauriti
+  - mauriti
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308104
+  regiao_planejamento: Cariri
+- id: milagres
+  name: Milagres
+  zone: z_cariri
+  municipality: milagres
+  type: city
+  latitude: -7.29749
+  longitude: -38.9378
+  aliases:
+  - Milagres
+  - milagres
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308302
+  regiao_planejamento: Cariri
+- id: missao_velha
+  name: Missão Velha
+  zone: z_cariri
+  municipality: missao_velha
+  type: city
+  latitude: -7.23522
+  longitude: -39.143
+  aliases:
+  - Missão Velha
+  - missao velha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308401
+  regiao_planejamento: Cariri
+- id: nova_olinda
+  name: Nova Olinda
+  zone: z_cariri
+  municipality: nova_olinda
+  type: city
+  latitude: -7.08415
+  longitude: -39.6713
+  aliases:
+  - Nova Olinda
+  - nova olinda
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309201
+  regiao_planejamento: Cariri
+- id: penaforte
+  name: Penaforte
+  zone: z_cariri
+  municipality: penaforte
+  type: city
+  latitude: -7.82163
+  longitude: -39.0707
+  aliases:
+  - Penaforte
+  - penaforte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310605
+  regiao_planejamento: Cariri
+- id: porteiras
+  name: Porteiras
+  zone: z_cariri
+  municipality: porteiras
+  type: city
+  latitude: -7.52265
+  longitude: -39.114
+  aliases:
+  - Porteiras
+  - porteiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311108
+  regiao_planejamento: Cariri
+- id: potengi
+  name: Potengi
+  zone: z_cariri
+  municipality: potengi
+  type: city
+  latitude: -7.09154
+  longitude: -40.0233
+  aliases:
+  - Potengi
+  - potengi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311207
+  regiao_planejamento: Cariri
+- id: salitre
+  name: Salitre
+  zone: z_cariri
+  municipality: salitre
+  type: city
+  latitude: -7.28398
+  longitude: -40.45
+  aliases:
+  - Salitre
+  - salitre
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311959
+  regiao_planejamento: Cariri
+- id: santana_do_cariri
+  name: Santana do Cariri
+  zone: z_cariri
+  municipality: santana_do_cariri
+  type: city
+  latitude: -7.17613
+  longitude: -39.7302
+  aliases:
+  - Santana do Cariri
+  - santana do cariri
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312106
+  regiao_planejamento: Cariri
+- id: tarrafas
+  name: Tarrafas
+  zone: z_cariri
+  municipality: tarrafas
+  type: city
+  latitude: -6.67838
+  longitude: -39.753
+  aliases:
+  - Tarrafas
+  - tarrafas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313252
+  regiao_planejamento: Cariri
+- id: varzea_alegre
+  name: Várzea Alegre
+  zone: z_cariri
+  municipality: varzea_alegre
+  type: city
+  latitude: -6.78264
+  longitude: -39.2942
+  aliases:
+  - Várzea Alegre
+  - varzea alegre
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2314003
+  regiao_planejamento: Cariri
+- id: iguatu
+  name: Iguatu
+  zone: z_centro_sul
+  municipality: iguatu
+  type: city
+  latitude: -6.36281
+  longitude: -39.2892
+  aliases:
+  - Iguatu
+  - iguatu
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2305506
+  regiao_planejamento: Centro-Sul
+- id: acopiara
+  name: Acopiara
+  zone: z_centro_sul
+  municipality: acopiara
+  type: city
+  latitude: -6.08911
+  longitude: -39.448
+  aliases:
+  - Acopiara
+  - acopiara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300309
+  regiao_planejamento: Centro-Sul
+- id: baixio
+  name: Baixio
+  zone: z_centro_sul
+  municipality: baixio
+  type: city
+  latitude: -6.71945
+  longitude: -38.7134
+  aliases:
+  - Baixio
+  - baixio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301802
+  regiao_planejamento: Centro-Sul
+- id: carius
+  name: Cariús
+  zone: z_centro_sul
+  municipality: carius
+  type: city
+  latitude: -6.52428
+  longitude: -39.4916
+  aliases:
+  - Cariús
+  - carius
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303303
+  regiao_planejamento: Centro-Sul
+- id: catarina
+  name: Catarina
+  zone: z_centro_sul
+  municipality: catarina
+  type: city
+  latitude: -6.12291
+  longitude: -39.8736
+  aliases:
+  - Catarina
+  - catarina
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303600
+  regiao_planejamento: Centro-Sul
+- id: cedro
+  name: Cedro
+  zone: z_centro_sul
+  municipality: cedro
+  type: city
+  latitude: -6.60034
+  longitude: -39.0609
+  aliases:
+  - Cedro
+  - cedro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303808
+  regiao_planejamento: Centro-Sul
+- id: ico
+  name: Icó
+  zone: z_centro_sul
+  municipality: ico
+  type: city
+  latitude: -6.39627
+  longitude: -38.8554
+  aliases:
+  - Icó
+  - ico
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305407
+  regiao_planejamento: Centro-Sul
+- id: ipaumirim
+  name: Ipaumirim
+  zone: z_centro_sul
+  municipality: ipaumirim
+  type: city
+  latitude: -6.78265
+  longitude: -38.7179
+  aliases:
+  - Ipaumirim
+  - ipaumirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305704
+  regiao_planejamento: Centro-Sul
+- id: jucas
+  name: Jucás
+  zone: z_centro_sul
+  municipality: jucas
+  type: city
+  latitude: -6.51523
+  longitude: -39.5187
+  aliases:
+  - Jucás
+  - jucas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307403
+  regiao_planejamento: Centro-Sul
+- id: oros
+  name: Orós
+  zone: z_centro_sul
+  municipality: oros
+  type: city
+  latitude: -6.25182
+  longitude: -38.9053
+  aliases:
+  - Orós
+  - oros
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309508
+  regiao_planejamento: Centro-Sul
+- id: quixelo
+  name: Quixelô
+  zone: z_centro_sul
+  municipality: quixelo
+  type: city
+  latitude: -6.24637
+  longitude: -39.2011
+  aliases:
+  - Quixelô
+  - quixelo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311355
+  regiao_planejamento: Centro-Sul
+- id: saboeiro
+  name: Saboeiro
+  zone: z_centro_sul
+  municipality: saboeiro
+  type: city
+  latitude: -6.5346
+  longitude: -39.9017
+  aliases:
+  - Saboeiro
+  - saboeiro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311900
+  regiao_planejamento: Centro-Sul
+- id: umari
+  name: Umari
+  zone: z_centro_sul
+  municipality: umari
+  type: city
+  latitude: -6.63893
+  longitude: -38.7008
+  aliases:
+  - Umari
+  - umari
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313708
+  regiao_planejamento: Centro-Sul
+- id: fortaleza
+  name: Fortaleza
+  zone: z_grande_fortaleza
+  municipality: fortaleza
+  type: city
+  latitude: -3.71664
+  longitude: -38.5423
+  aliases:
+  - Fortaleza
+  - fortaleza
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2304400
+  regiao_planejamento: Grande Fortaleza
+- id: aquiraz
+  name: Aquiraz
+  zone: z_grande_fortaleza
+  municipality: aquiraz
+  type: city
+  latitude: -3.89929
+  longitude: -38.3896
+  aliases:
+  - Aquiraz
+  - aquiraz
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301000
+  regiao_planejamento: Grande Fortaleza
+- id: cascavel
+  name: Cascavel
+  zone: z_grande_fortaleza
+  municipality: cascavel
+  type: city
+  latitude: -4.12967
+  longitude: -38.2412
+  aliases:
+  - Cascavel
+  - cascavel
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303501
+  regiao_planejamento: Grande Fortaleza
+- id: caucaia
+  name: Caucaia
+  zone: z_grande_fortaleza
+  municipality: caucaia
+  type: city
+  latitude: -3.72797
+  longitude: -38.6619
+  aliases:
+  - Caucaia
+  - caucaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303709
+  regiao_planejamento: Grande Fortaleza
+- id: chorozinho
+  name: Chorozinho
+  zone: z_grande_fortaleza
+  municipality: chorozinho
+  type: city
+  latitude: -4.28873
+  longitude: -38.4986
+  aliases:
+  - Chorozinho
+  - chorozinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303956
+  regiao_planejamento: Grande Fortaleza
+- id: eusebio
+  name: Eusébio
+  zone: z_grande_fortaleza
+  municipality: eusebio
+  type: city
+  latitude: -3.8925
+  longitude: -38.4559
+  aliases:
+  - Eusébio
+  - eusebio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304285
+  regiao_planejamento: Grande Fortaleza
+- id: guaiuba
+  name: Guaiúba
+  zone: z_grande_fortaleza
+  municipality: guaiuba
+  type: city
+  latitude: -4.04057
+  longitude: -38.6404
+  aliases:
+  - Guaiúba
+  - guaiuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304954
+  regiao_planejamento: Grande Fortaleza
+- id: horizonte
+  name: Horizonte
+  zone: z_grande_fortaleza
+  municipality: horizonte
+  type: city
+  latitude: -4.1209
+  longitude: -38.4707
+  aliases:
+  - Horizonte
+  - horizonte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305233
+  regiao_planejamento: Grande Fortaleza
+- id: itaitinga
+  name: Itaitinga
+  zone: z_grande_fortaleza
+  municipality: itaitinga
+  type: city
+  latitude: -3.96577
+  longitude: -38.5298
+  aliases:
+  - Itaitinga
+  - itaitinga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306256
+  regiao_planejamento: Grande Fortaleza
+- id: maracanau
+  name: Maracanaú
+  zone: z_grande_fortaleza
+  municipality: maracanau
+  type: city
+  latitude: -3.86699
+  longitude: -38.6259
+  aliases:
+  - Maracanaú
+  - maracanau
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307650
+  regiao_planejamento: Grande Fortaleza
+- id: maranguape
+  name: Maranguape
+  zone: z_grande_fortaleza
+  municipality: maranguape
+  type: city
+  latitude: -3.89143
+  longitude: -38.6829
+  aliases:
+  - Maranguape
+  - maranguape
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307700
+  regiao_planejamento: Grande Fortaleza
+- id: pacajus
+  name: Pacajus
+  zone: z_grande_fortaleza
+  municipality: pacajus
+  type: city
+  latitude: -4.17107
+  longitude: -38.465
+  aliases:
+  - Pacajus
+  - pacajus
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309607
+  regiao_planejamento: Grande Fortaleza
+- id: pacatuba
+  name: Pacatuba
+  zone: z_grande_fortaleza
+  municipality: pacatuba
+  type: city
+  latitude: -3.9784
+  longitude: -38.6183
+  aliases:
+  - Pacatuba
+  - pacatuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309706
+  regiao_planejamento: Grande Fortaleza
+- id: paracuru
+  name: Paracuru
+  zone: z_grande_fortaleza
+  municipality: paracuru
+  type: city
+  latitude: -3.41436
+  longitude: -39.03
+  aliases:
+  - Paracuru
+  - paracuru
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310209
+  regiao_planejamento: Grande Fortaleza
+- id: paraipaba
+  name: Paraipaba
+  zone: z_grande_fortaleza
+  municipality: paraipaba
+  type: city
+  latitude: -3.43799
+  longitude: -39.1479
+  aliases:
+  - Paraipaba
+  - paraipaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310258
+  regiao_planejamento: Grande Fortaleza
+- id: pindoretama
+  name: Pindoretama
+  zone: z_grande_fortaleza
+  municipality: pindoretama
+  type: city
+  latitude: -4.01584
+  longitude: -38.3061
+  aliases:
+  - Pindoretama
+  - pindoretama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310852
+  regiao_planejamento: Grande Fortaleza
+- id: sao_goncalo_do_amarante
+  name: São Gonçalo do Amarante
+  zone: z_grande_fortaleza
+  municipality: sao_goncalo_do_amarante
+  type: city
+  latitude: -3.60515
+  longitude: -38.9726
+  aliases:
+  - São Gonçalo do Amarante
+  - sao goncalo do amarante
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312403
+  regiao_planejamento: Grande Fortaleza
+- id: sao_luis_do_curu
+  name: São Luís do Curu
+  zone: z_grande_fortaleza
+  municipality: sao_luis_do_curu
+  type: city
+  latitude: -3.66976
+  longitude: -39.2391
+  aliases:
+  - São Luís do Curu
+  - sao luis do curu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312601
+  regiao_planejamento: Grande Fortaleza
+- id: trairi
+  name: Trairi
+  zone: z_grande_fortaleza
+  municipality: trairi
+  type: city
+  latitude: -3.26932
+  longitude: -39.2681
+  aliases:
+  - Trairi
+  - trairi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313500
+  regiao_planejamento: Grande Fortaleza
+- id: aracati
+  name: Aracati
+  zone: z_litoral_leste
+  municipality: aracati
+  type: city
+  latitude: -4.55826
+  longitude: -37.7679
+  aliases:
+  - Aracati
+  - aracati
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2301109
+  regiao_planejamento: Litoral Leste
+- id: beberibe
+  name: Beberibe
+  zone: z_litoral_leste
+  municipality: beberibe
+  type: city
+  latitude: -4.17741
+  longitude: -38.1271
+  aliases:
+  - Beberibe
+  - beberibe
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302206
+  regiao_planejamento: Litoral Leste
+- id: fortim
+  name: Fortim
+  zone: z_litoral_leste
+  municipality: fortim
+  type: city
+  latitude: -4.45126
+  longitude: -37.7981
+  aliases:
+  - Fortim
+  - fortim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304459
+  regiao_planejamento: Litoral Leste
+- id: icapui
+  name: Icapuí
+  zone: z_litoral_leste
+  municipality: icapui
+  type: city
+  latitude: -4.71206
+  longitude: -37.3531
+  aliases:
+  - Icapuí
+  - icapui
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305357
+  regiao_planejamento: Litoral Leste
+- id: itaicaba
+  name: Itaiçaba
+  zone: z_litoral_leste
+  municipality: itaicaba
+  type: city
+  latitude: -4.67146
+  longitude: -37.833
+  aliases:
+  - Itaiçaba
+  - itaicaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306207
+  regiao_planejamento: Litoral Leste
+- id: jaguaruana
+  name: Jaguaruana
+  zone: z_litoral_leste
+  municipality: jaguaruana
+  type: city
+  latitude: -4.83151
+  longitude: -37.781
+  aliases:
+  - Jaguaruana
+  - jaguaruana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307007
+  regiao_planejamento: Litoral Leste
+- id: camocim
+  name: Camocim
+  zone: z_litoral_norte
+  municipality: camocim
+  type: city
+  latitude: -2.9005
+  longitude: -40.8544
+  aliases:
+  - Camocim
+  - camocim
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2302602
+  regiao_planejamento: Litoral Norte
+- id: acarau
+  name: Acaraú
+  zone: z_litoral_norte
+  municipality: acarau
+  type: city
+  latitude: -2.88769
+  longitude: -40.1183
+  aliases:
+  - Acaraú
+  - acarau
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300200
+  regiao_planejamento: Litoral Norte
+- id: barroquinha
+  name: Barroquinha
+  zone: z_litoral_norte
+  municipality: barroquinha
+  type: city
+  latitude: -3.02051
+  longitude: -41.1358
+  aliases:
+  - Barroquinha
+  - barroquinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302057
+  regiao_planejamento: Litoral Norte
+- id: bela_cruz
+  name: Bela Cruz
+  zone: z_litoral_norte
+  municipality: bela_cruz
+  type: city
+  latitude: -3.04996
+  longitude: -40.1671
+  aliases:
+  - Bela Cruz
+  - bela cruz
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302305
+  regiao_planejamento: Litoral Norte
+- id: chaval
+  name: Chaval
+  zone: z_litoral_norte
+  municipality: chaval
+  type: city
+  latitude: -3.03571
+  longitude: -41.2435
+  aliases:
+  - Chaval
+  - chaval
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303907
+  regiao_planejamento: Litoral Norte
+- id: cruz
+  name: Cruz
+  zone: z_litoral_norte
+  municipality: cruz
+  type: city
+  latitude: -2.91813
+  longitude: -40.176
+  aliases:
+  - Cruz
+  - cruz
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304251
+  regiao_planejamento: Litoral Norte
+- id: granja
+  name: Granja
+  zone: z_litoral_norte
+  municipality: granja
+  type: city
+  latitude: -3.12788
+  longitude: -40.8372
+  aliases:
+  - Granja
+  - granja
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304707
+  regiao_planejamento: Litoral Norte
+- id: itarema
+  name: Itarema
+  zone: z_litoral_norte
+  municipality: itarema
+  type: city
+  latitude: -2.9248
+  longitude: -39.9167
+  aliases:
+  - Itarema
+  - itarema
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306553
+  regiao_planejamento: Litoral Norte
+- id: jijoca_de_jericoacoara
+  name: Jijoca de Jericoacoara
+  zone: z_litoral_norte
+  municipality: jijoca_de_jericoacoara
+  type: city
+  latitude: -2.79331
+  longitude: -40.5127
+  aliases:
+  - Jijoca de Jericoacoara
+  - jijoca de jericoacoara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307254
+  regiao_planejamento: Litoral Norte
+- id: marco
+  name: Marco
+  zone: z_litoral_norte
+  municipality: marco
+  type: city
+  latitude: -3.1285
+  longitude: -40.1582
+  aliases:
+  - Marco
+  - marco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307809
+  regiao_planejamento: Litoral Norte
+- id: martinopole
+  name: Martinópole
+  zone: z_litoral_norte
+  municipality: martinopole
+  type: city
+  latitude: -3.2252
+  longitude: -40.6896
+  aliases:
+  - Martinópole
+  - martinopole
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307908
+  regiao_planejamento: Litoral Norte
+- id: morrinhos
+  name: Morrinhos
+  zone: z_litoral_norte
+  municipality: morrinhos
+  type: city
+  latitude: -3.23426
+  longitude: -40.1233
+  aliases:
+  - Morrinhos
+  - morrinhos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308906
+  regiao_planejamento: Litoral Norte
+- id: uruoca
+  name: Uruoca
+  zone: z_litoral_norte
+  municipality: uruoca
+  type: city
+  latitude: -3.30819
+  longitude: -40.5628
+  aliases:
+  - Uruoca
+  - uruoca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313906
+  regiao_planejamento: Litoral Norte
+- id: itapipoca
+  name: Itapipoca
+  zone: z_litoral_oeste
+  municipality: itapipoca
+  type: city
+  latitude: -3.49933
+  longitude: -39.5836
+  aliases:
+  - Itapipoca
+  - itapipoca
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2306405
+  regiao_planejamento: Litoral Oeste
+- id: amontada
+  name: Amontada
+  zone: z_litoral_oeste
+  municipality: amontada
+  type: city
+  latitude: -3.36017
+  longitude: -39.8288
+  aliases:
+  - Amontada
+  - amontada
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300754
+  regiao_planejamento: Litoral Oeste
+- id: apuiares
+  name: Apuiarés
+  zone: z_litoral_oeste
+  municipality: apuiares
+  type: city
+  latitude: -3.94506
+  longitude: -39.4359
+  aliases:
+  - Apuiarés
+  - apuiares
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300903
+  regiao_planejamento: Litoral Oeste
+- id: general_sampaio
+  name: General Sampaio
+  zone: z_litoral_oeste
+  municipality: general_sampaio
+  type: city
+  latitude: -4.04351
+  longitude: -39.454
+  aliases:
+  - General Sampaio
+  - general sampaio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304608
+  regiao_planejamento: Litoral Oeste
+- id: iraucuba
+  name: Irauçuba
+  zone: z_litoral_oeste
+  municipality: iraucuba
+  type: city
+  latitude: -3.74737
+  longitude: -39.7843
+  aliases:
+  - Irauçuba
+  - iraucuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306108
+  regiao_planejamento: Litoral Oeste
+- id: itapaje
+  name: Itapajé
+  zone: z_litoral_oeste
+  municipality: itapaje
+  type: city
+  latitude: -3.68314
+  longitude: -39.5855
+  aliases:
+  - Itapajé
+  - itapaje
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306306
+  regiao_planejamento: Litoral Oeste
+- id: miraima
+  name: Miraíma
+  zone: z_litoral_oeste
+  municipality: miraima
+  type: city
+  latitude: -3.56867
+  longitude: -39.9663
+  aliases:
+  - Miraíma
+  - miraima
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308377
+  regiao_planejamento: Litoral Oeste
+- id: pentecoste
+  name: Pentecoste
+  zone: z_litoral_oeste
+  municipality: pentecoste
+  type: city
+  latitude: -3.79274
+  longitude: -39.2692
+  aliases:
+  - Pentecoste
+  - pentecoste
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310704
+  regiao_planejamento: Litoral Oeste
+- id: tejucuoca
+  name: Tejuçuoca
+  zone: z_litoral_oeste
+  municipality: tejucuoca
+  type: city
+  latitude: -3.98831
+  longitude: -39.5799
+  aliases:
+  - Tejuçuoca
+  - tejucuoca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313351
+  regiao_planejamento: Litoral Oeste
+- id: tururu
+  name: Tururu
+  zone: z_litoral_oeste
+  municipality: tururu
+  type: city
+  latitude: -3.58413
+  longitude: -39.4297
+  aliases:
+  - Tururu
+  - tururu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313559
+  regiao_planejamento: Litoral Oeste
+- id: umirim
+  name: Umirim
+  zone: z_litoral_oeste
+  municipality: umirim
+  type: city
+  latitude: -3.67654
+  longitude: -39.3465
+  aliases:
+  - Umirim
+  - umirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313757
+  regiao_planejamento: Litoral Oeste
+- id: uruburetama
+  name: Uruburetama
+  zone: z_litoral_oeste
+  municipality: uruburetama
+  type: city
+  latitude: -3.62316
+  longitude: -39.5107
+  aliases:
+  - Uruburetama
+  - uruburetama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313807
+  regiao_planejamento: Litoral Oeste
+- id: baturite
+  name: Baturité
+  zone: z_macico_de_baturite
+  municipality: baturite
+  type: city
+  latitude: -4.32598
+  longitude: -38.8812
+  aliases:
+  - Baturité
+  - baturite
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2302107
+  regiao_planejamento: Maciço de Baturité
+- id: acarape
+  name: Acarape
+  zone: z_macico_de_baturite
+  municipality: acarape
+  type: city
+  latitude: -4.22083
+  longitude: -38.7055
+  aliases:
+  - Acarape
+  - acarape
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300150
+  regiao_planejamento: Maciço de Baturité
+- id: aracoiaba
+  name: Aracoiaba
+  zone: z_macico_de_baturite
+  municipality: aracoiaba
+  type: city
+  latitude: -4.36872
+  longitude: -38.8125
+  aliases:
+  - Aracoiaba
+  - aracoiaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301208
+  regiao_planejamento: Maciço de Baturité
+- id: aratuba
+  name: Aratuba
+  zone: z_macico_de_baturite
+  municipality: aratuba
+  type: city
+  latitude: -4.41229
+  longitude: -39.0471
+  aliases:
+  - Aratuba
+  - aratuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301406
+  regiao_planejamento: Maciço de Baturité
+- id: barreira
+  name: Barreira
+  zone: z_macico_de_baturite
+  municipality: barreira
+  type: city
+  latitude: -4.28921
+  longitude: -38.6429
+  aliases:
+  - Barreira
+  - barreira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301950
+  regiao_planejamento: Maciço de Baturité
+- id: capistrano
+  name: Capistrano
+  zone: z_macico_de_baturite
+  municipality: capistrano
+  type: city
+  latitude: -4.45569
+  longitude: -38.9048
+  aliases:
+  - Capistrano
+  - capistrano
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302909
+  regiao_planejamento: Maciço de Baturité
+- id: guaramiranga
+  name: Guaramiranga
+  zone: z_macico_de_baturite
+  municipality: guaramiranga
+  type: city
+  latitude: -4.26248
+  longitude: -38.932
+  aliases:
+  - Guaramiranga
+  - guaramiranga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305100
+  regiao_planejamento: Maciço de Baturité
+- id: itapiuna
+  name: Itapiúna
+  zone: z_macico_de_baturite
+  municipality: itapiuna
+  type: city
+  latitude: -4.55516
+  longitude: -38.9281
+  aliases:
+  - Itapiúna
+  - itapiuna
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306504
+  regiao_planejamento: Maciço de Baturité
+- id: mulungu
+  name: Mulungu
+  zone: z_macico_de_baturite
+  municipality: mulungu
+  type: city
+  latitude: -4.30294
+  longitude: -38.9951
+  aliases:
+  - Mulungu
+  - mulungu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309102
+  regiao_planejamento: Maciço de Baturité
+- id: ocara
+  name: Ocara
+  zone: z_macico_de_baturite
+  municipality: ocara
+  type: city
+  latitude: -4.48523
+  longitude: -38.5933
+  aliases:
+  - Ocara
+  - ocara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309458
+  regiao_planejamento: Maciço de Baturité
+- id: pacoti
+  name: Pacoti
+  zone: z_macico_de_baturite
+  municipality: pacoti
+  type: city
+  latitude: -4.22492
+  longitude: -38.922
+  aliases:
+  - Pacoti
+  - pacoti
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309805
+  regiao_planejamento: Maciço de Baturité
+- id: palmacia
+  name: Palmácia
+  zone: z_macico_de_baturite
+  municipality: palmacia
+  type: city
+  latitude: -4.13831
+  longitude: -38.8446
+  aliases:
+  - Palmácia
+  - palmacia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310100
+  regiao_planejamento: Maciço de Baturité
+- id: redencao
+  name: Redenção
+  zone: z_macico_de_baturite
+  municipality: redencao
+  type: city
+  latitude: -4.21587
+  longitude: -38.7277
+  aliases:
+  - Redenção
+  - redencao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311603
+  regiao_planejamento: Maciço de Baturité
+- id: tiangua
+  name: Tianguá
+  zone: z_serra_da_ibiapaba
+  municipality: tiangua
+  type: city
+  latitude: -3.72965
+  longitude: -40.9923
+  aliases:
+  - Tianguá
+  - tiangua
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2313401
+  regiao_planejamento: Serra da Ibiapaba
+- id: carnaubal
+  name: Carnaubal
+  zone: z_serra_da_ibiapaba
+  municipality: carnaubal
+  type: city
+  latitude: -4.15985
+  longitude: -40.9413
+  aliases:
+  - Carnaubal
+  - carnaubal
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303402
+  regiao_planejamento: Serra da Ibiapaba
+- id: croata
+  name: Croatá
+  zone: z_serra_da_ibiapaba
+  municipality: croata
+  type: city
+  latitude: -4.40481
+  longitude: -40.9022
+  aliases:
+  - Croatá
+  - croata
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304236
+  regiao_planejamento: Serra da Ibiapaba
+- id: guaraciaba_do_norte
+  name: Guaraciaba do Norte
+  zone: z_serra_da_ibiapaba
+  municipality: guaraciaba_do_norte
+  type: city
+  latitude: -4.15814
+  longitude: -40.7476
+  aliases:
+  - Guaraciaba do Norte
+  - guaraciaba do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305001
+  regiao_planejamento: Serra da Ibiapaba
+- id: ibiapina
+  name: Ibiapina
+  zone: z_serra_da_ibiapaba
+  municipality: ibiapina
+  type: city
+  latitude: -3.92403
+  longitude: -40.8911
+  aliases:
+  - Ibiapina
+  - ibiapina
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305308
+  regiao_planejamento: Serra da Ibiapaba
+- id: ipu
+  name: Ipu
+  zone: z_serra_da_ibiapaba
+  municipality: ipu
+  type: city
+  latitude: -4.31748
+  longitude: -40.7059
+  aliases:
+  - Ipu
+  - ipu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305803
+  regiao_planejamento: Serra da Ibiapaba
+- id: sao_benedito
+  name: São Benedito
+  zone: z_serra_da_ibiapaba
+  municipality: sao_benedito
+  type: city
+  latitude: -4.04713
+  longitude: -40.8596
+  aliases:
+  - São Benedito
+  - sao benedito
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312304
+  regiao_planejamento: Serra da Ibiapaba
+- id: ubajara
+  name: Ubajara
+  zone: z_serra_da_ibiapaba
+  municipality: ubajara
+  type: city
+  latitude: -3.85448
+  longitude: -40.9204
+  aliases:
+  - Ubajara
+  - ubajara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313609
+  regiao_planejamento: Serra da Ibiapaba
+- id: vicosa_do_ceara
+  name: Viçosa do Ceará
+  zone: z_serra_da_ibiapaba
+  municipality: vicosa_do_ceara
+  type: city
+  latitude: -3.5667
+  longitude: -41.0916
+  aliases:
+  - Viçosa do Ceará
+  - vicosa do ceara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2314102
+  regiao_planejamento: Serra da Ibiapaba
+- id: quixada
+  name: Quixadá
+  zone: z_sertao_central
+  municipality: quixada
+  type: city
+  latitude: -4.9663
+  longitude: -39.0155
+  aliases:
+  - Quixadá
+  - quixada
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2311306
+  regiao_planejamento: Sertão Central
+- id: banabuiu
+  name: Banabuiú
+  zone: z_sertao_central
+  municipality: banabuiu
+  type: city
+  latitude: -5.30454
+  longitude: -38.9132
+  aliases:
+  - Banabuiú
+  - banabuiu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301851
+  regiao_planejamento: Sertão Central
+- id: choro
+  name: Choró
+  zone: z_sertao_central
+  municipality: choro
+  type: city
+  latitude: -4.83906
+  longitude: -39.1344
+  aliases:
+  - Choró
+  - choro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303931
+  regiao_planejamento: Sertão Central
+- id: deputado_irapuan_pinheiro
+  name: Deputado Irapuan Pinheiro
+  zone: z_sertao_central
+  municipality: deputado_irapuan_pinheiro
+  type: city
+  latitude: -5.91485
+  longitude: -39.257
+  aliases:
+  - Deputado Irapuan Pinheiro
+  - deputado irapuan pinheiro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304269
+  regiao_planejamento: Sertão Central
+- id: ibaretama
+  name: Ibaretama
+  zone: z_sertao_central
+  municipality: ibaretama
+  type: city
+  latitude: -4.80376
+  longitude: -38.7501
+  aliases:
+  - Ibaretama
+  - ibaretama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305266
+  regiao_planejamento: Sertão Central
+- id: ibicuitinga
+  name: Ibicuitinga
+  zone: z_sertao_central
+  municipality: ibicuitinga
+  type: city
+  latitude: -4.96999
+  longitude: -38.6362
+  aliases:
+  - Ibicuitinga
+  - ibicuitinga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305332
+  regiao_planejamento: Sertão Central
+- id: milha
+  name: Milhã
+  zone: z_sertao_central
+  municipality: milha
+  type: city
+  latitude: -5.67252
+  longitude: -39.1875
+  aliases:
+  - Milhã
+  - milha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308351
+  regiao_planejamento: Sertão Central
+- id: mombaca
+  name: Mombaça
+  zone: z_sertao_central
+  municipality: mombaca
+  type: city
+  latitude: -5.73844
+  longitude: -39.63
+  aliases:
+  - Mombaça
+  - mombaca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308500
+  regiao_planejamento: Sertão Central
+- id: pedra_branca
+  name: Pedra Branca
+  zone: z_sertao_central
+  municipality: pedra_branca
+  type: city
+  latitude: -5.45341
+  longitude: -39.7078
+  aliases:
+  - Pedra Branca
+  - pedra branca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310506
+  regiao_planejamento: Sertão Central
+- id: piquet_carneiro
+  name: Piquet Carneiro
+  zone: z_sertao_central
+  municipality: piquet_carneiro
+  type: city
+  latitude: -5.80025
+  longitude: -39.417
+  aliases:
+  - Piquet Carneiro
+  - piquet carneiro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310902
+  regiao_planejamento: Sertão Central
+- id: quixeramobim
+  name: Quixeramobim
+  zone: z_sertao_central
+  municipality: quixeramobim
+  type: city
+  latitude: -5.19067
+  longitude: -39.2889
+  aliases:
+  - Quixeramobim
+  - quixeramobim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311405
+  regiao_planejamento: Sertão Central
+- id: senador_pompeu
+  name: Senador Pompeu
+  zone: z_sertao_central
+  municipality: senador_pompeu
+  type: city
+  latitude: -5.58244
+  longitude: -39.3704
+  aliases:
+  - Senador Pompeu
+  - senador pompeu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312700
+  regiao_planejamento: Sertão Central
+- id: solonopole
+  name: Solonópole
+  zone: z_sertao_central
+  municipality: solonopole
+  type: city
+  latitude: -5.71894
+  longitude: -39.0107
+  aliases:
+  - Solonópole
+  - solonopole
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313005
+  regiao_planejamento: Sertão Central
+- id: caninde
+  name: Canindé
+  zone: z_sertao_de_caninde
+  municipality: caninde
+  type: city
+  latitude: -4.35162
+  longitude: -39.3155
+  aliases:
+  - Canindé
+  - caninde
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2302800
+  regiao_planejamento: Sertão de Canindé
+- id: boa_viagem
+  name: Boa Viagem
+  zone: z_sertao_de_caninde
+  municipality: boa_viagem
+  type: city
+  latitude: -5.11258
+  longitude: -39.7337
+  aliases:
+  - Boa Viagem
+  - boa viagem
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2302404
+  regiao_planejamento: Sertão de Canindé
+- id: caridade
+  name: Caridade
+  zone: z_sertao_de_caninde
+  municipality: caridade
+  type: city
+  latitude: -4.22514
+  longitude: -39.1912
+  aliases:
+  - Caridade
+  - caridade
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303006
+  regiao_planejamento: Sertão de Canindé
+- id: itatira
+  name: Itatira
+  zone: z_sertao_de_caninde
+  municipality: itatira
+  type: city
+  latitude: -4.52608
+  longitude: -39.6202
+  aliases:
+  - Itatira
+  - itatira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306603
+  regiao_planejamento: Sertão de Canindé
+- id: madalena
+  name: Madalena
+  zone: z_sertao_de_caninde
+  municipality: madalena
+  type: city
+  latitude: -4.84601
+  longitude: -39.5725
+  aliases:
+  - Madalena
+  - madalena
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2307635
+  regiao_planejamento: Sertão de Canindé
+- id: paramoti
+  name: Paramoti
+  zone: z_sertao_de_caninde
+  municipality: paramoti
+  type: city
+  latitude: -4.08815
+  longitude: -39.2417
+  aliases:
+  - Paramoti
+  - paramoti
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310407
+  regiao_planejamento: Sertão de Canindé
+- id: sobral
+  name: Sobral
+  zone: z_sertao_de_sobral
+  municipality: sobral
+  type: city
+  latitude: -3.68913
+  longitude: -40.3482
+  aliases:
+  - Sobral
+  - sobral
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2312908
+  regiao_planejamento: Sertão de Sobral
+- id: alcantaras
+  name: Alcântaras
+  zone: z_sertao_de_sobral
+  municipality: alcantaras
+  type: city
+  latitude: -3.58537
+  longitude: -40.5479
+  aliases:
+  - Alcântaras
+  - alcantaras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300507
+  regiao_planejamento: Sertão de Sobral
+- id: carire
+  name: Cariré
+  zone: z_sertao_de_sobral
+  municipality: carire
+  type: city
+  latitude: -3.94858
+  longitude: -40.476
+  aliases:
+  - Cariré
+  - carire
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303105
+  regiao_planejamento: Sertão de Sobral
+- id: coreau
+  name: Coreaú
+  zone: z_sertao_de_sobral
+  municipality: coreau
+  type: city
+  latitude: -3.5415
+  longitude: -40.6587
+  aliases:
+  - Coreaú
+  - coreau
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304004
+  regiao_planejamento: Sertão de Sobral
+- id: forquilha
+  name: Forquilha
+  zone: z_sertao_de_sobral
+  municipality: forquilha
+  type: city
+  latitude: -3.79945
+  longitude: -40.2634
+  aliases:
+  - Forquilha
+  - forquilha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304350
+  regiao_planejamento: Sertão de Sobral
+- id: frecheirinha
+  name: Frecheirinha
+  zone: z_sertao_de_sobral
+  municipality: frecheirinha
+  type: city
+  latitude: -3.75557
+  longitude: -40.818
+  aliases:
+  - Frecheirinha
+  - frecheirinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304509
+  regiao_planejamento: Sertão de Sobral
+- id: graca
+  name: Graça
+  zone: z_sertao_de_sobral
+  municipality: graca
+  type: city
+  latitude: -4.04422
+  longitude: -40.749
+  aliases:
+  - Graça
+  - graca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304657
+  regiao_planejamento: Sertão de Sobral
+- id: groairas
+  name: Groaíras
+  zone: z_sertao_de_sobral
+  municipality: groairas
+  type: city
+  latitude: -3.91787
+  longitude: -40.3852
+  aliases:
+  - Groaíras
+  - groairas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304905
+  regiao_planejamento: Sertão de Sobral
+- id: massape
+  name: Massapê
+  zone: z_sertao_de_sobral
+  municipality: massape
+  type: city
+  latitude: -3.52364
+  longitude: -40.3423
+  aliases:
+  - Massapê
+  - massape
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308005
+  regiao_planejamento: Sertão de Sobral
+- id: meruoca
+  name: Meruoca
+  zone: z_sertao_de_sobral
+  municipality: meruoca
+  type: city
+  latitude: -3.53974
+  longitude: -40.4531
+  aliases:
+  - Meruoca
+  - meruoca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308203
+  regiao_planejamento: Sertão de Sobral
+- id: moraujo
+  name: Moraújo
+  zone: z_sertao_de_sobral
+  municipality: moraujo
+  type: city
+  latitude: -3.46311
+  longitude: -40.6776
+  aliases:
+  - Moraújo
+  - moraujo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308807
+  regiao_planejamento: Sertão de Sobral
+- id: mucambo
+  name: Mucambo
+  zone: z_sertao_de_sobral
+  municipality: mucambo
+  type: city
+  latitude: -3.90271
+  longitude: -40.7452
+  aliases:
+  - Mucambo
+  - mucambo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309003
+  regiao_planejamento: Sertão de Sobral
+- id: pacuja
+  name: Pacujá
+  zone: z_sertao_de_sobral
+  municipality: pacuja
+  type: city
+  latitude: -3.98327
+  longitude: -40.6989
+  aliases:
+  - Pacujá
+  - pacuja
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309904
+  regiao_planejamento: Sertão de Sobral
+- id: pires_ferreira
+  name: Pires Ferreira
+  zone: z_sertao_de_sobral
+  municipality: pires_ferreira
+  type: city
+  latitude: -4.23922
+  longitude: -40.6442
+  aliases:
+  - Pires Ferreira
+  - pires ferreira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310951
+  regiao_planejamento: Sertão de Sobral
+- id: reriutaba
+  name: Reriutaba
+  zone: z_sertao_de_sobral
+  municipality: reriutaba
+  type: city
+  latitude: -4.14191
+  longitude: -40.5759
+  aliases:
+  - Reriutaba
+  - reriutaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311702
+  regiao_planejamento: Sertão de Sobral
+- id: santana_do_acarau
+  name: Santana do Acaraú
+  zone: z_sertao_de_sobral
+  municipality: santana_do_acarau
+  type: city
+  latitude: -3.46144
+  longitude: -40.2118
+  aliases:
+  - Santana do Acaraú
+  - santana do acarau
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312007
+  regiao_planejamento: Sertão de Sobral
+- id: senador_sa
+  name: Senador Sá
+  zone: z_sertao_de_sobral
+  municipality: senador_sa
+  type: city
+  latitude: -3.35305
+  longitude: -40.4662
+  aliases:
+  - Senador Sá
+  - senador sa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312809
+  regiao_planejamento: Sertão de Sobral
+- id: varjota
+  name: Varjota
+  zone: z_sertao_de_sobral
+  municipality: varjota
+  type: city
+  latitude: -4.19387
+  longitude: -40.4741
+  aliases:
+  - Varjota
+  - varjota
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313955
+  regiao_planejamento: Sertão de Sobral
+- id: crateus
+  name: Crateús
+  zone: z_sertao_dos_crateus
+  municipality: crateus
+  type: city
+  latitude: -5.16768
+  longitude: -40.6536
+  aliases:
+  - Crateús
+  - crateus
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2304103
+  regiao_planejamento: Sertão dos Crateús
+- id: ararenda
+  name: Ararendá
+  zone: z_sertao_dos_crateus
+  municipality: ararenda
+  type: city
+  latitude: -4.74567
+  longitude: -40.831
+  aliases:
+  - Ararendá
+  - ararenda
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301257
+  regiao_planejamento: Sertão dos Crateús
+- id: catunda
+  name: Catunda
+  zone: z_sertao_dos_crateus
+  municipality: catunda
+  type: city
+  latitude: -4.64336
+  longitude: -40.2
+  aliases:
+  - Catunda
+  - catunda
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2303659
+  regiao_planejamento: Sertão dos Crateús
+- id: hidrolandia
+  name: Hidrolândia
+  zone: z_sertao_dos_crateus
+  municipality: hidrolandia
+  type: city
+  latitude: -4.40958
+  longitude: -40.4056
+  aliases:
+  - Hidrolândia
+  - hidrolandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305209
+  regiao_planejamento: Sertão dos Crateús
+- id: independencia
+  name: Independência
+  zone: z_sertao_dos_crateus
+  municipality: independencia
+  type: city
+  latitude: -5.38789
+  longitude: -40.3085
+  aliases:
+  - Independência
+  - independencia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305605
+  regiao_planejamento: Sertão dos Crateús
+- id: ipaporanga
+  name: Ipaporanga
+  zone: z_sertao_dos_crateus
+  municipality: ipaporanga
+  type: city
+  latitude: -4.89764
+  longitude: -40.7537
+  aliases:
+  - Ipaporanga
+  - ipaporanga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305654
+  regiao_planejamento: Sertão dos Crateús
+- id: ipueiras
+  name: Ipueiras
+  zone: z_sertao_dos_crateus
+  municipality: ipueiras
+  type: city
+  latitude: -4.53802
+  longitude: -40.7118
+  aliases:
+  - Ipueiras
+  - ipueiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2305902
+  regiao_planejamento: Sertão dos Crateús
+- id: monsenhor_tabosa
+  name: Monsenhor Tabosa
+  zone: z_sertao_dos_crateus
+  municipality: monsenhor_tabosa
+  type: city
+  latitude: -4.79102
+  longitude: -40.0646
+  aliases:
+  - Monsenhor Tabosa
+  - monsenhor tabosa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308609
+  regiao_planejamento: Sertão dos Crateús
+- id: nova_russas
+  name: Nova Russas
+  zone: z_sertao_dos_crateus
+  municipality: nova_russas
+  type: city
+  latitude: -4.70581
+  longitude: -40.5621
+  aliases:
+  - Nova Russas
+  - nova russas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309300
+  regiao_planejamento: Sertão dos Crateús
+- id: novo_oriente
+  name: Novo Oriente
+  zone: z_sertao_dos_crateus
+  municipality: novo_oriente
+  type: city
+  latitude: -5.52552
+  longitude: -40.7713
+  aliases:
+  - Novo Oriente
+  - novo oriente
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2309409
+  regiao_planejamento: Sertão dos Crateús
+- id: poranga
+  name: Poranga
+  zone: z_sertao_dos_crateus
+  municipality: poranga
+  type: city
+  latitude: -4.74672
+  longitude: -40.9205
+  aliases:
+  - Poranga
+  - poranga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311009
+  regiao_planejamento: Sertão dos Crateús
+- id: santa_quiteria
+  name: Santa Quitéria
+  zone: z_sertao_dos_crateus
+  municipality: santa_quiteria
+  type: city
+  latitude: -4.32608
+  longitude: -40.1523
+  aliases:
+  - Santa Quitéria
+  - santa quiteria
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312205
+  regiao_planejamento: Sertão dos Crateús
+- id: tamboril
+  name: Tamboril
+  zone: z_sertao_dos_crateus
+  municipality: tamboril
+  type: city
+  latitude: -4.83136
+  longitude: -40.3196
+  aliases:
+  - Tamboril
+  - tamboril
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313203
+  regiao_planejamento: Sertão dos Crateús
+- id: taua
+  name: Tauá
+  zone: z_sertao_dos_inhamuns
+  municipality: taua
+  type: city
+  latitude: -5.98585
+  longitude: -40.2968
+  aliases:
+  - Tauá
+  - taua
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2313302
+  regiao_planejamento: Sertão dos Inhamuns
+- id: aiuaba
+  name: Aiuaba
+  zone: z_sertao_dos_inhamuns
+  municipality: aiuaba
+  type: city
+  latitude: -6.57122
+  longitude: -40.1178
+  aliases:
+  - Aiuaba
+  - aiuaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300408
+  regiao_planejamento: Sertão dos Inhamuns
+- id: arneiroz
+  name: Arneiroz
+  zone: z_sertao_dos_inhamuns
+  municipality: arneiroz
+  type: city
+  latitude: -6.3165
+  longitude: -40.1653
+  aliases:
+  - Arneiroz
+  - arneiroz
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2301505
+  regiao_planejamento: Sertão dos Inhamuns
+- id: parambu
+  name: Parambu
+  zone: z_sertao_dos_inhamuns
+  municipality: parambu
+  type: city
+  latitude: -6.20768
+  longitude: -40.6905
+  aliases:
+  - Parambu
+  - parambu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310308
+  regiao_planejamento: Sertão dos Inhamuns
+- id: quiterianopolis
+  name: Quiterianópolis
+  zone: z_sertao_dos_inhamuns
+  municipality: quiterianopolis
+  type: city
+  latitude: -5.8425
+  longitude: -40.7002
+  aliases:
+  - Quiterianópolis
+  - quiterianopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311264
+  regiao_planejamento: Sertão dos Inhamuns
+- id: limoeiro_do_norte
+  name: Limoeiro do Norte
+  zone: z_vale_do_jaguaribe
+  municipality: limoeiro_do_norte
+  type: city
+  latitude: -5.14392
+  longitude: -38.0847
+  aliases:
+  - Limoeiro do Norte
+  - limoeiro do norte
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2307601
+  regiao_planejamento: Vale do Jaguaribe
+- id: alto_santo
+  name: Alto Santo
+  zone: z_vale_do_jaguaribe
+  municipality: alto_santo
+  type: city
+  latitude: -5.50894
+  longitude: -38.2743
+  aliases:
+  - Alto Santo
+  - alto santo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2300705
+  regiao_planejamento: Vale do Jaguaribe
+- id: erere
+  name: Ereré
+  zone: z_vale_do_jaguaribe
+  municipality: erere
+  type: city
+  latitude: -6.02751
+  longitude: -38.3461
+  aliases:
+  - Ereré
+  - erere
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2304277
+  regiao_planejamento: Vale do Jaguaribe
+- id: iracema
+  name: Iracema
+  zone: z_vale_do_jaguaribe
+  municipality: iracema
+  type: city
+  latitude: -5.8124
+  longitude: -38.2919
+  aliases:
+  - Iracema
+  - iracema
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306009
+  regiao_planejamento: Vale do Jaguaribe
+- id: jaguaretama
+  name: Jaguaretama
+  zone: z_vale_do_jaguaribe
+  municipality: jaguaretama
+  type: city
+  latitude: -5.6051
+  longitude: -38.7639
+  aliases:
+  - Jaguaretama
+  - jaguaretama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306702
+  regiao_planejamento: Vale do Jaguaribe
+- id: jaguaribara
+  name: Jaguaribara
+  zone: z_vale_do_jaguaribe
+  municipality: jaguaribara
+  type: city
+  latitude: -5.67765
+  longitude: -38.5359
+  aliases:
+  - Jaguaribara
+  - jaguaribara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306801
+  regiao_planejamento: Vale do Jaguaribe
+- id: jaguaribe
+  name: Jaguaribe
+  zone: z_vale_do_jaguaribe
+  municipality: jaguaribe
+  type: city
+  latitude: -5.90213
+  longitude: -38.6227
+  aliases:
+  - Jaguaribe
+  - jaguaribe
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2306900
+  regiao_planejamento: Vale do Jaguaribe
+- id: morada_nova
+  name: Morada Nova
+  zone: z_vale_do_jaguaribe
+  municipality: morada_nova
+  type: city
+  latitude: -5.09736
+  longitude: -38.3702
+  aliases:
+  - Morada Nova
+  - morada nova
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2308708
+  regiao_planejamento: Vale do Jaguaribe
+- id: palhano
+  name: Palhano
+  zone: z_vale_do_jaguaribe
+  municipality: palhano
+  type: city
+  latitude: -4.73672
+  longitude: -37.9655
+  aliases:
+  - Palhano
+  - palhano
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310001
+  regiao_planejamento: Vale do Jaguaribe
+- id: pereiro
+  name: Pereiro
+  zone: z_vale_do_jaguaribe
+  municipality: pereiro
+  type: city
+  latitude: -6.03576
+  longitude: -38.4624
+  aliases:
+  - Pereiro
+  - pereiro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2310803
+  regiao_planejamento: Vale do Jaguaribe
+- id: potiretama
+  name: Potiretama
+  zone: z_vale_do_jaguaribe
+  municipality: potiretama
+  type: city
+  latitude: -5.71287
+  longitude: -38.1578
+  aliases:
+  - Potiretama
+  - potiretama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311231
+  regiao_planejamento: Vale do Jaguaribe
+- id: quixere
+  name: Quixeré
+  zone: z_vale_do_jaguaribe
+  municipality: quixere
+  type: city
+  latitude: -5.07148
+  longitude: -37.9802
+  aliases:
+  - Quixeré
+  - quixere
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311504
+  regiao_planejamento: Vale do Jaguaribe
+- id: russas
+  name: Russas
+  zone: z_vale_do_jaguaribe
+  municipality: russas
+  type: city
+  latitude: -4.92673
+  longitude: -37.9721
+  aliases:
+  - Russas
+  - russas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2311801
+  regiao_planejamento: Vale do Jaguaribe
+- id: sao_joao_do_jaguaribe
+  name: São João do Jaguaribe
+  zone: z_vale_do_jaguaribe
+  municipality: sao_joao_do_jaguaribe
+  type: city
+  latitude: -5.27516
+  longitude: -38.2694
+  aliases:
+  - São João do Jaguaribe
+  - sao joao do jaguaribe
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2312502
+  regiao_planejamento: Vale do Jaguaribe
+- id: tabuleiro_do_norte
+  name: Tabuleiro do Norte
+  zone: z_vale_do_jaguaribe
+  municipality: tabuleiro_do_norte
+  type: city
+  latitude: -5.24353
+  longitude: -38.1282
+  aliases:
+  - Tabuleiro do Norte
+  - tabuleiro do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2313104
+  regiao_planejamento: Vale do Jaguaribe
+points_of_interest: {}
