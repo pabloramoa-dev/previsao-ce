@@ -4,6 +4,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from math import isfinite
 
 def norm(s):
     return re.sub('[^a-z0-9]+',' ',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode()).strip()
@@ -104,8 +105,8 @@ def narrate(beats):
     result=[]
     for beat in beats:
         rows=(beat.get('dados') or {}).get('cidades') if beat.get('tipo')=='resumo' else None
-        if rows and all(isinstance(r.get('max'),(float,int)) and r.get('nome') for r in rows):
-            text=' '.join(f"{r['nome']}, {round(r['max'])} graus." for r in rows)
+        if rows and all(isinstance(r.get('max'),(float,int)) and not isinstance(r['max'], bool) and isfinite(r['max']) and r.get('nome') for r in rows):
+            text=' '.join(f"Em {r['nome']}, a máxima prevista é de {round(r['max'])} graus." for r in rows)
             beat=dict(beat,fala=text,legenda=text)
         result.append(beat)
     return result
