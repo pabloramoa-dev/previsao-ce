@@ -28,6 +28,7 @@ jobs:
           EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
           AUTOMATION_ENABLED: ${{ vars.AUTOMATION_ENABLED }}
           IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
         run: |
           python - <<'PY'
           import json, os
@@ -39,7 +40,7 @@ jobs:
           configured = (os.environ.get('EXPECTED_IG_USERNAME') or '').lstrip('@')
           from datetime import datetime, timezone
           from src.previsao.publish.janela import avaliar
-          liberada, motivo = avaliar(os.environ.get('IG_CONNECTED_AT', ''), datetime.now(timezone.utc))
+          liberada, motivo = avaliar(os.environ.get('IG_CONNECTED_AT', ''), datetime.now(timezone.utc), os.environ.get('IG_LIBERACAO_ANTECIPADA', ''))
           report = {'publication': False, 'expected_username': esperado, 'configured_username_matches': configured == esperado, 'automation_enabled': os.environ.get('AUTOMATION_ENABLED') == 'true', 'connection_window_open': liberada, 'connection_window_reason': motivo}
           if missing:
               report.update(status='blocked', reason='missing_credentials', missing=missing)
