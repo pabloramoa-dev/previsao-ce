@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 45
     env:
       PREVISAO_SIMULACAO: '1'
+      # Mesmo teto do pipeline em produção; o piloto jamais publica.
       QA_DUR_MAX: '120'
       PREVISAO_HORA_ALVO: '6'
       PREVISAO_ESTILO: vox
