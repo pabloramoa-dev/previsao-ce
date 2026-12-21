@@ -313,7 +313,7 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
         except Exception as _erro:
             print(f'[boletim_util] falhou ({_erro!r}); usando o roteiro antigo')
 
-    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
+    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado', 'chove_onde'):
         from destaques_se import narrate
         batidas = narrate(batidas)
 
@@ -370,9 +370,8 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
     agora = dt.datetime.now(estado.fuso())
     data_iso = agora.date().isoformat() if not demo else (bloco.get('date') or agora.date().isoformat())
     plano = DIRECAO.planejar(batidas, [dict(ini=a, fim=z) for a,z in tempos], personagem)
-    from src.previsao.render.practical import tips
     pacote = {
-        'dicas_praticas': tips(locs),
+        'dicas_praticas': [],  # foco no quadro de cidades, sem conselhos genéricos
         'direcao': plano if DIRECAO.ativo() else [],
         'dur': dur, 'personagem': personagem, 'formato': formato, 'demo': demo,
         'data': data_iso, 'data_ext': data_extenso(data_iso),
@@ -392,7 +391,7 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
     from compor import compor, sincronizar_marca
     sincronizar_marca()   # card "Seguir" e avatar sempre com a marca deste canal
     page = compor(pacote)
-    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
+    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado', 'chove_onde'):
         try:
             from destaques_se import enrich
             from src.previsao.editorial.boletim_util import _hoje_parcial
