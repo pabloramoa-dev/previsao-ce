@@ -391,7 +391,7 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
     from compor import compor, sincronizar_marca
     sincronizar_marca()   # card "Seguir" e avatar sempre com a marca deste canal
     page = compor(pacote)
-    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado', 'chove_onde'):
+    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
         try:
             from destaques_se import enrich
             from src.previsao.editorial.boletim_util import _hoje_parcial
