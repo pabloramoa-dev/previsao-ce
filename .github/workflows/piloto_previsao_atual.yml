@@ -1,6 +1,9 @@
 name: Piloto Ceará — previsão atualizada (sem publicar)
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/piloto_previsao_atual.yml']
 permissions:
   contents: read
 jobs:
