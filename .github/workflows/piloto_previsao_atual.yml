@@ -104,7 +104,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: steps.pauta.outputs.seguir == 'sim'
         with:
-          name: piloto-espirito-santo-${{ github.run_id }}
+          name: piloto-ceara-${{ github.run_id }}
           path: output/
           retention-days: 3
 
