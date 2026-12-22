@@ -1,6 +1,12 @@
 {
- "atualizado_em": "2026-12-22T06:01:14-03:00",
+ "atualizado_em": "2026-12-22T18:01:16-03:00",
  "municipios": {
+  "acarau": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "alto_santo": {
    "origem": "reel",
    "turno": "manha",
@@ -11,6 +17,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "caninde": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "capistrano": {
@@ -25,10 +37,22 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "ipu": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "ipueiras": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "iraucuba": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "jucas": {
@@ -55,6 +79,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "monsenhor_tabosa": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "paramoti": {
    "origem": "reel",
    "turno": "noite",
@@ -73,6 +103,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "santana_do_acarau": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "tejucuoca": {
    "origem": "reel",
    "turno": "noite",
@@ -83,6 +119,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "trairi": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
    "vezes": 1
   }
  },
