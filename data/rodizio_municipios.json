@@ -1,9 +1,15 @@
 {
- "atualizado_em": "2026-12-22T18:01:16-03:00",
+ "atualizado_em": "2026-12-23T06:01:05-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "acopiara": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-23",
    "vezes": 1
   },
@@ -37,6 +43,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "icapui": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "ipu": {
    "origem": "reel",
    "turno": "noite",
@@ -55,10 +67,22 @@
    "ultima": "2026-12-23",
    "vezes": 1
   },
+  "jati": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "jucas": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "limoeiro_do_norte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "maracanau": {
@@ -85,10 +109,28 @@
    "ultima": "2026-12-23",
    "vezes": 1
   },
+  "ocara": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "pacatuba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "paramoti": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "piquet_carneiro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "potengi": {
