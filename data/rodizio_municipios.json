@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T06:01:05-03:00",
+ "atualizado_em": "2026-12-23T18:01:00-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -11,6 +11,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "alcantaras": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "alto_santo": {
@@ -41,6 +47,18 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "fortaleza": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "guaraciaba_do_norte": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "icapui": {
@@ -85,6 +103,12 @@
    "ultima": "2026-12-23",
    "vezes": 1
   },
+  "madalena": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
   "maracanau": {
    "origem": "reel",
    "turno": "noite",
@@ -95,6 +119,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "martinopole": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "meruoca": {
@@ -139,6 +169,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "quiterianopolis": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
   "quixada": {
    "origem": "reel",
    "turno": "manha",
@@ -167,6 +203,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "uruburetama": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
    "vezes": 1
   }
  },
