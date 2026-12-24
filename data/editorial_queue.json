@@ -5414,7 +5414,7 @@
     "created_at": "2026-12-23T17:15:43.204814-03:00",
     "expires_at": "2026-12-23T19:15:15-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -5472,7 +5472,7 @@
     "created_at": "2026-12-23T17:15:43.204814-03:00",
     "expires_at": "2026-12-23T19:15:15-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -5745,7 +5745,7 @@
     "created_at": "2026-12-23T17:15:43.204814-03:00",
     "expires_at": "2026-12-23T19:15:15-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -5970,6 +5970,1136 @@
     "dedupe_key": "43e6f18966be8981e935c91a484204ab7ef8359e9ff210796f96b8eeda57394e",
     "created_at": "2026-12-23T17:15:43.204814-03:00",
     "expires_at": "2026-12-23T19:15:15-03:00",
+    "vetoes": [],
+    "status": "expired",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "fim_de_semana",
+    "topic": "fim_de_semana",
+    "location_ids": [
+      "aracati",
+      "baturite",
+      "camocim",
+      "caninde",
+      "crateus",
+      "fortaleza",
+      "iguatu",
+      "itapipoca",
+      "juazeiro_do_norte",
+      "limoeiro_do_norte",
+      "quixada",
+      "sobral",
+      "taua",
+      "tiangua",
+      "aracoiaba",
+      "baixio",
+      "barroquinha",
+      "catunda",
+      "choro",
+      "erere",
+      "graca",
+      "horizonte",
+      "ibicuitinga",
+      "iracema",
+      "itaicaba",
+      "jardim",
+      "missao_velha",
+      "mulungu",
+      "parambu",
+      "sao_benedito",
+      "umari"
+    ],
+    "facts": {
+      "aracati": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "baturite": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "camocim": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caninde": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "crateus": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fortaleza": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "iguatu": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapipoca": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "juazeiro_do_norte": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "limoeiro_do_norte": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "quixada": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sobral": {
+        "max_c": 39,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "taua": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "tiangua": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "aracoiaba": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "baixio": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barroquinha": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "catunda": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "choro": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "erere": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "graca": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "horizonte": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "ibicuitinga": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "iracema": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itaicaba": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "jardim": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "missao_velha": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "mulungu": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "parambu": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_benedito": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "umari": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 5,
+      "novelty": 5
+    },
+    "extra": {
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "forecast": {
+        "2026-12-26": [
+          {
+            "id": "aracati",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "baturite",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "camocim",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "caninde",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "crateus",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "fortaleza",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "iguatu",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itapipoca",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "juazeiro_do_norte",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "limoeiro_do_norte",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "quixada",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sobral",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "taua",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "tiangua",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "aracoiaba",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "baixio",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "barroquinha",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "catunda",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "choro",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "erere",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "graca",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "horizonte",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "ibicuitinga",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "iracema",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itaicaba",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "jardim",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "missao_velha",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "mulungu",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "parambu",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_benedito",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "umari",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ],
+        "2026-12-27": [
+          {
+            "id": "aracati",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "baturite",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "camocim",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "caninde",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "crateus",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "fortaleza",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "iguatu",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itapipoca",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "juazeiro_do_norte",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "limoeiro_do_norte",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "quixada",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sobral",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "taua",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "tiangua",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "aracoiaba",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "baixio",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "barroquinha",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "catunda",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "choro",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "erere",
+            "max_c": 39,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "graca",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "horizonte",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "ibicuitinga",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "iracema",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itaicaba",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "jardim",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "missao_velha",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "mulungu",
+            "max_c": 26,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "parambu",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_benedito",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "umari",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ]
+      }
+    },
+    "total": 20,
+    "classification": "reel_priority",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "8f6ca9e032ee4c4b3253",
+    "dedupe_key": "16e4ea5efb89d2001eace733e3e7ec35693b750d9f4f59629f5077261e81edad",
+    "created_at": "2026-12-24T05:15:55.937499-03:00",
+    "expires_at": "2026-12-24T07:15:10-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "temperatura",
+    "location_ids": [
+      "sobral",
+      "mulungu"
+    ],
+    "facts": {
+      "sobral": {
+        "max_c": 39,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "mulungu": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 4,
+      "contrast": 5,
+      "shareability": 3,
+      "novelty": 3
+    },
+    "extra": {
+      "contrast": {
+        "spread": 9.0,
+        "threshold": 4,
+        "relevant": true,
+        "crosses_gust_threshold": false,
+        "low": {
+          "id": "mulungu",
+          "name": "Mulungu",
+          "value": 30.0
+        },
+        "high": {
+          "id": "sobral",
+          "name": "Sobral",
+          "value": 39.0
+        },
+        "available_locations": 31
+      }
+    },
+    "total": 20,
+    "classification": "reel_priority",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "47b7a71dc47e4c89b110",
+    "dedupe_key": "23f77afe1aec98b8188f0f315d234b025586a55f84eff55083ba83d3652766ca",
+    "created_at": "2026-12-24T05:15:55.937499-03:00",
+    "expires_at": "2026-12-24T07:15:10-03:00",
+    "vetoes": [],
+    "status": "published",
+    "confidence": 75.0,
+    "language": "forecast",
+    "claimed_at": "2026-12-24T06:00:22-03:00",
+    "published_at": "2026-12-24T06:01:07-03:00",
+    "media_id": "18062977109566772",
+    "retencao": {
+      "versao": "gancho_factual_v2",
+      "gancho": "Em Sobral, máxima de 39 graus.",
+      "tema": "calor",
+      "cta": "Comente sua cidade que a gente responde.",
+      "duracao_s": 35.34,
+      "capa_s": 0.55
+    }
+  },
+  {
+    "format": "amanha_no_estado",
+    "topic": "amanha",
+    "location_ids": [
+      "aracati",
+      "baturite",
+      "camocim",
+      "caninde",
+      "crateus",
+      "fortaleza",
+      "iguatu",
+      "itapipoca",
+      "juazeiro_do_norte",
+      "limoeiro_do_norte",
+      "quixada",
+      "sobral",
+      "taua",
+      "tiangua",
+      "aracoiaba",
+      "baixio",
+      "barroquinha",
+      "catunda",
+      "choro",
+      "erere",
+      "graca",
+      "horizonte",
+      "ibicuitinga",
+      "iracema",
+      "itaicaba",
+      "jardim",
+      "missao_velha",
+      "mulungu",
+      "parambu",
+      "sao_benedito",
+      "umari"
+    ],
+    "facts": {
+      "aracati": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "baturite": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "camocim": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caninde": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "crateus": {
+        "max_c": 39,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fortaleza": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "iguatu": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapipoca": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "juazeiro_do_norte": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "limoeiro_do_norte": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "quixada": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sobral": {
+        "max_c": 39,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "taua": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "tiangua": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "aracoiaba": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "baixio": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barroquinha": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "catunda": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "choro": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "erere": {
+        "max_c": 39,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "graca": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "horizonte": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "ibicuitinga": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "iracema": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itaicaba": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "jardim": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "missao_velha": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "mulungu": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "parambu": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_benedito": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "umari": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 4,
+      "novelty": 3
+    },
+    "extra": {
+      "date": "2026-12-25"
+    },
+    "total": 18,
+    "classification": "reel",
+    "turno": "noite",
+    "character": "bia",
+    "hook_key": "969a982b6fa731dce42b",
+    "dedupe_key": "925e255fab883bc29fcb93b7371b7710f15da307f66e4912900fd1d569916f70",
+    "created_at": "2026-12-24T05:15:55.937499-03:00",
+    "expires_at": "2026-12-24T07:15:10-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "antes_de_sair",
+    "topic": "resumo",
+    "location_ids": [
+      "aracati",
+      "baturite",
+      "camocim",
+      "caninde",
+      "crateus",
+      "fortaleza",
+      "iguatu",
+      "itapipoca",
+      "juazeiro_do_norte",
+      "limoeiro_do_norte",
+      "quixada",
+      "sobral",
+      "taua",
+      "tiangua",
+      "aracoiaba",
+      "baixio",
+      "barroquinha",
+      "catunda",
+      "choro",
+      "erere",
+      "graca",
+      "horizonte",
+      "ibicuitinga",
+      "iracema",
+      "itaicaba",
+      "jardim",
+      "missao_velha",
+      "mulungu",
+      "parambu",
+      "sao_benedito",
+      "umari"
+    ],
+    "facts": {
+      "aracati": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "baturite": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "camocim": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caninde": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "crateus": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fortaleza": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "iguatu": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapipoca": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "juazeiro_do_norte": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "limoeiro_do_norte": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "quixada": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sobral": {
+        "max_c": 39,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "taua": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "tiangua": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "aracoiaba": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "baixio": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barroquinha": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "catunda": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "choro": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "erere": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "graca": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "horizonte": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "ibicuitinga": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "iracema": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itaicaba": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "jardim": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "missao_velha": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "mulungu": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "parambu": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_benedito": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "umari": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 3,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 3,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "6b0d691436e76774f873",
+    "dedupe_key": "287060ca9a186f6acdbffe5066a788430fb1cef6f0ed0496a267ce5039b7dcf4",
+    "created_at": "2026-12-24T05:15:55.937499-03:00",
+    "expires_at": "2026-12-24T07:15:10-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "janela_chuva",
+    "location_ids": [
+      "barroquinha"
+    ],
+    "facts": {
+      "barroquinha": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 4,
+      "contrast": 0,
+      "shareability": 4,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "2d78efde5a0b403a43ad",
+    "dedupe_key": "8095eaca7e47071ab7687bbec87b2d4f98adb28268f8e9842c44d87c44ad58d0",
+    "created_at": "2026-12-24T05:15:55.937499-03:00",
+    "expires_at": "2026-12-24T07:15:10-03:00",
     "vetoes": [],
     "status": "ready",
     "confidence": 75.0,

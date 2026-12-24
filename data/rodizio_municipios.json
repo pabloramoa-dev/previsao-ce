@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T18:01:00-03:00",
+ "atualizado_em": "2026-12-24T06:01:07-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -49,6 +49,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "erere": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
   "fortaleza": {
    "origem": "reel",
    "turno": "noite",
@@ -58,6 +64,18 @@
   "guaraciaba_do_norte": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "horizonte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "ibicuitinga": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-24",
    "vezes": 1
   },
@@ -83,6 +101,18 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "itaicaba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "jardim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "jati": {
@@ -137,6 +167,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "mulungu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "ocara": {
@@ -203,6 +239,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "umari": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "uruburetama": {
