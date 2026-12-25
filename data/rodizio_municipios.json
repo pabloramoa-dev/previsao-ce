@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T18:01:28-03:00",
+ "atualizado_em": "2026-12-25T06:01:07-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -23,6 +23,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "baixio": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
+  "banabuiu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
    "vezes": 1
   },
   "barroquinha": {
@@ -133,6 +145,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "jaguaruana": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "jardim": {
    "origem": "reel",
    "turno": "manha",
@@ -211,6 +229,12 @@
    "ultima": "2026-12-23",
    "vezes": 1
   },
+  "paracuru": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "parambu": {
    "origem": "reel",
    "turno": "noite",
@@ -221,6 +245,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "penaforte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
    "vezes": 1
   },
   "pindoretama": {
@@ -253,10 +283,22 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "redencao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "santana_do_acarau": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "tabuleiro_do_norte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
    "vezes": 1
   },
   "tejucuoca": {
