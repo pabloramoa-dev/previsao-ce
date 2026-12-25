@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T06:01:07-03:00",
+ "atualizado_em": "2026-12-25T18:01:15-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -47,6 +47,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "boa_viagem": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "camocim": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "caninde": {
@@ -97,6 +109,12 @@
    "ultima": "2026-12-25",
    "vezes": 1
   },
+  "general_sampaio": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "guaraciaba_do_norte": {
    "origem": "reel",
    "turno": "noite",
@@ -109,6 +127,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "ibiapina": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "ibicuitinga": {
    "origem": "reel",
    "turno": "manha",
@@ -119,6 +143,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "independencia": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "ipu": {
@@ -199,6 +229,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "massape": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "meruoca": {
    "origem": "reel",
    "turno": "noite",
@@ -221,6 +257,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "pacajus": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "pacatuba": {
