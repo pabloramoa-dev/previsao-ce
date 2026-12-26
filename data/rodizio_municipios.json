@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T18:01:15-03:00",
+ "atualizado_em": "2026-12-26T06:01:34-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -79,6 +79,12 @@
    "ultima": "2026-12-25",
    "vezes": 1
   },
+  "catarina": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "croata": {
    "origem": "reel",
    "turno": "noite",
@@ -103,6 +109,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "fortim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "frecheirinha": {
    "origem": "reel",
    "turno": "noite",
@@ -112,6 +124,12 @@
   "general_sampaio": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "guaiuba": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-26",
    "vezes": 1
   },
@@ -175,6 +193,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "itapiuna": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "jaguaruana": {
    "origem": "reel",
    "turno": "manha",
@@ -232,6 +256,12 @@
   "massape": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "mauriti": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-26",
    "vezes": 1
   },
@@ -313,6 +343,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "potiretama": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "quiterianopolis": {
    "origem": "reel",
    "turno": "noite",
@@ -335,6 +371,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "senador_pompeu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "tabuleiro_do_norte": {
