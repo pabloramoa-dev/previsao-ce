@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T06:01:34-03:00",
+ "atualizado_em": "2026-12-26T18:01:13-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -193,10 +193,22 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "itaitinga": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
   "itapiuna": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "itatira": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-27",
    "vezes": 1
   },
   "jaguaruana": {
@@ -283,6 +295,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "novo_oriente": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
   "ocara": {
    "origem": "reel",
    "turno": "manha",
@@ -325,6 +343,12 @@
    "ultima": "2026-12-25",
    "vezes": 1
   },
+  "pentecoste": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
   "pindoretama": {
    "origem": "reel",
    "turno": "noite",
@@ -335,6 +359,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "pires_ferreira": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-27",
    "vezes": 1
   },
   "potengi": {
@@ -371,6 +401,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "sao_benedito": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-27",
    "vezes": 1
   },
   "senador_pompeu": {
@@ -419,6 +455,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "uruoca": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-27",
    "vezes": 1
   }
  },
