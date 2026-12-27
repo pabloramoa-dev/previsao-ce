@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T18:01:13-03:00",
+ "atualizado_em": "2026-12-27T06:01:57-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -25,6 +25,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "aracati": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
   "baixio": {
    "origem": "reel",
    "turno": "manha",
@@ -35,6 +41,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-25",
+   "vezes": 1
+  },
+  "barbalha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
    "vezes": 1
   },
   "barroquinha": {
@@ -145,6 +157,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "ibaretama": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
   "ibiapina": {
    "origem": "reel",
    "turno": "noite",
@@ -179,6 +197,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "iracema": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
    "vezes": 1
   },
   "iraucuba": {
@@ -319,6 +343,12 @@
    "ultima": "2026-12-23",
    "vezes": 1
   },
+  "palmacia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
   "paracuru": {
    "origem": "reel",
    "turno": "manha",
@@ -391,6 +421,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "quixelo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
   "redencao": {
    "origem": "reel",
    "turno": "manha",
@@ -406,6 +442,12 @@
   "sao_benedito": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "sao_goncalo_do_amarante": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-27",
    "vezes": 1
   },
