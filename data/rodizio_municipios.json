@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T18:01:24-03:00",
+ "atualizado_em": "2026-12-28T06:01:13-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -37,6 +37,12 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "aratuba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
   "baixio": {
    "origem": "reel",
    "turno": "manha",
@@ -64,8 +70,8 @@
   "beberibe": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "boa_viagem": {
    "origem": "reel",
@@ -101,6 +107,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "chorozinho": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "crateus": {
@@ -157,6 +169,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "granjeiro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
   "guaiuba": {
    "origem": "reel",
    "turno": "manha",
@@ -203,6 +221,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "ipaumirim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "ipu": {
@@ -331,6 +355,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "milha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
   "monsenhor_tabosa": {
    "origem": "reel",
    "turno": "noite",
@@ -407,6 +437,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "pereiro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "pindoretama": {
