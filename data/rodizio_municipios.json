@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T06:01:13-03:00",
+ "atualizado_em": "2026-12-28T18:01:18-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -11,6 +11,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "aiuaba": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "alcantaras": {
@@ -29,6 +35,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "aquiraz": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "aracati": {
@@ -88,8 +100,8 @@
   "caninde": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "capistrano": {
    "origem": "reel",
@@ -101,6 +113,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-25",
+   "vezes": 1
+  },
+  "carnaubal": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "catarina": {
@@ -271,6 +289,12 @@
    "ultima": "2026-12-26",
    "vezes": 1
   },
+  "itarema": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "itatira": {
    "origem": "reel",
    "turno": "noite",
@@ -365,6 +389,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "moraujo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "mulungu": {
@@ -545,6 +575,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "tururu": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "umari": {
