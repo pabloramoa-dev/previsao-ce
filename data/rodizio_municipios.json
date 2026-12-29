@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T18:01:18-03:00",
+ "atualizado_em": "2026-12-29T06:01:03-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -127,6 +127,12 @@
    "ultima": "2026-12-26",
    "vezes": 1
   },
+  "cedro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "chorozinho": {
    "origem": "reel",
    "turno": "manha",
@@ -205,6 +211,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "guaramiranga": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "horizonte": {
    "origem": "reel",
    "turno": "manha",
@@ -232,8 +244,8 @@
   "icapui": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "independencia": {
    "origem": "reel",
@@ -299,6 +311,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "jaguaretama": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "jaguaruana": {
@@ -383,6 +401,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "mombaca": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "monsenhor_tabosa": {
@@ -493,6 +517,12 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "porteiras": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "potengi": {
    "origem": "reel",
    "turno": "manha",
@@ -545,6 +575,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "sao_luis_do_curu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "senador_pompeu": {
