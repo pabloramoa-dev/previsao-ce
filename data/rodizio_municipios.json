@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T06:01:03-03:00",
+ "atualizado_em": "2026-12-29T18:01:13-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -35,6 +35,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "apuiares": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "aquiraz": {
@@ -121,6 +127,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "cascavel": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "catarina": {
    "origem": "reel",
    "turno": "manha",
@@ -131,6 +143,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "chaval": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "chorozinho": {
@@ -358,8 +376,8 @@
   "madalena": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "maracanau": {
    "origem": "reel",
@@ -517,6 +535,12 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "poranga": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "porteiras": {
    "origem": "reel",
    "turno": "manha",
@@ -589,6 +613,12 @@
    "ultima": "2026-12-26",
    "vezes": 1
   },
+  "senador_sa": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "tabuleiro_do_norte": {
    "origem": "reel",
    "turno": "manha",
@@ -617,6 +647,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "ubajara": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "umari": {
