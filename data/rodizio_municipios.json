@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T18:01:13-03:00",
+ "atualizado_em": "2026-12-30T06:01:23-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -53,6 +53,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "aracoiaba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "aratuba": {
@@ -121,6 +127,12 @@
    "ultima": "2026-12-25",
    "vezes": 1
   },
+  "carius": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "carnaubal": {
    "origem": "reel",
    "turno": "noite",
@@ -137,6 +149,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "caucaia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "cedro": {
@@ -161,6 +179,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "crato": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "croata": {
@@ -304,8 +328,8 @@
   "itaicaba": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "itaitinga": {
    "origem": "reel",
@@ -575,6 +599,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "quixeramobim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "quixere": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "redencao": {
