@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T06:01:23-03:00",
+ "atualizado_em": "2026-12-30T18:00:52-03:00",
  "municipios": {
   "acarau": {
    "origem": "reel",
@@ -124,8 +124,8 @@
   "caridade": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "carius": {
    "origem": "reel",
@@ -203,6 +203,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "eusebio": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "fortaleza": {
@@ -337,6 +343,12 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "itapaje": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "itapiuna": {
    "origem": "reel",
    "turno": "manha",
@@ -415,6 +427,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "marco": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "martinopole": {
    "origem": "reel",
    "turno": "noite",
@@ -491,6 +509,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "pacuja": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "palmacia": {
@@ -661,6 +685,12 @@
    "ultima": "2026-12-25",
    "vezes": 1
   },
+  "tamboril": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "tejucuoca": {
    "origem": "reel",
    "turno": "noite",
@@ -670,8 +700,8 @@
   "tiangua": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "trairi": {
    "origem": "reel",
