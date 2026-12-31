@@ -1,6 +1,12 @@
 {
- "atualizado_em": "2026-12-30T18:00:52-03:00",
+ "atualizado_em": "2026-12-31T06:01:11-03:00",
  "municipios": {
+  "acarape": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "acarau": {
    "origem": "reel",
    "turno": "noite",
@@ -376,8 +382,8 @@
   "jaguaruana": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "jardim": {
    "origem": "reel",
@@ -395,6 +401,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "juazeiro_do_norte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "jucas": {
@@ -417,9 +429,9 @@
   },
   "maracanau": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "maranguape": {
    "origem": "reel",
@@ -643,6 +655,12 @@
    "ultima": "2026-12-25",
    "vezes": 1
   },
+  "saboeiro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "santana_do_acarau": {
    "origem": "reel",
    "turno": "noite",
@@ -661,6 +679,12 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "sao_joao_do_jaguaribe": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "sao_luis_do_curu": {
    "origem": "reel",
    "turno": "manha",
@@ -677,6 +701,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "solonopole": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "tabuleiro_do_norte": {
