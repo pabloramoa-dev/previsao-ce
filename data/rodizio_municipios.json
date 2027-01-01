@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T06:01:25-03:00",
+ "atualizado_em": "2027-01-01T18:00:53-03:00",
  "municipios": {
   "acarape": {
    "origem": "reel",
@@ -73,6 +73,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "arneiroz": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "baixio": {
    "origem": "reel",
    "turno": "manha",
@@ -108,6 +114,12 @@
    "turno": "manha",
    "ultima": "2026-12-28",
    "vezes": 2
+  },
+  "bela_cruz": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
   },
   "boa_viagem": {
    "origem": "reel",
@@ -286,8 +298,8 @@
   "guaraciaba_do_norte": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "guaramiranga": {
    "origem": "reel",
@@ -391,6 +403,12 @@
    "ultima": "2026-12-31",
    "vezes": 1
   },
+  "itapipoca": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "itapiuna": {
    "origem": "reel",
    "turno": "manha",
@@ -406,8 +424,8 @@
   "itatira": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "jaguaretama": {
    "origem": "reel",
@@ -533,6 +551,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "mucambo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "mulungu": {
@@ -790,8 +814,8 @@
   "trairi": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "tururu": {
    "origem": "reel",
