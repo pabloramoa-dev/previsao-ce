@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T18:00:49-03:00",
+ "atualizado_em": "2027-01-01T06:01:25-03:00",
  "municipios": {
   "acarape": {
    "origem": "reel",
@@ -91,6 +91,12 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "barreira": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "barroquinha": {
    "origem": "reel",
    "turno": "noite",
@@ -136,6 +142,12 @@
   "carire": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "caririacu": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2027-01-01",
    "vezes": 1
   },
@@ -232,8 +244,8 @@
   "fortim": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 1
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "frecheirinha": {
    "origem": "reel",
@@ -312,6 +324,12 @@
    "turno": "manha",
    "ultima": "2026-12-29",
    "vezes": 2
+  },
+  "iguatu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
   },
   "independencia": {
    "origem": "reel",
@@ -544,13 +562,19 @@
   "pacatuba": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "pacuja": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-31",
+   "vezes": 1
+  },
+  "palhano": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "palmacia": {
@@ -582,6 +606,12 @@
    "turno": "noite",
    "ultima": "2026-12-28",
    "vezes": 2
+  },
+  "pedra_branca": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
   },
   "penaforte": {
    "origem": "reel",
