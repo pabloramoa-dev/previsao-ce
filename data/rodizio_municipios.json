@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T18:00:53-03:00",
+ "atualizado_em": "2027-01-02T06:01:04-03:00",
  "municipios": {
   "acarape": {
    "origem": "reel",
@@ -31,6 +31,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "altaneira": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "alto_santo": {
    "origem": "reel",
    "turno": "manha",
@@ -58,8 +64,8 @@
   "aracati": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "aracoiaba": {
    "origem": "reel",
@@ -235,6 +241,12 @@
    "ultima": "2026-12-22",
    "vezes": 1
   },
+  "deputado_irapuan_pinheiro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "erere": {
    "origem": "reel",
    "turno": "manha",
@@ -310,8 +322,8 @@
   "horizonte": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "ibaretama": {
    "origem": "reel",
@@ -577,6 +589,12 @@
    "ultima": "2026-12-23",
    "vezes": 1
   },
+  "oros": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "pacajus": {
    "origem": "reel",
    "turno": "noite",
@@ -588,6 +606,12 @@
    "turno": "manha",
    "ultima": "2027-01-01",
    "vezes": 2
+  },
+  "pacoti": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
   },
   "pacuja": {
    "origem": "reel",
@@ -731,6 +755,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-25",
+   "vezes": 1
+  },
+  "russas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "saboeiro": {
